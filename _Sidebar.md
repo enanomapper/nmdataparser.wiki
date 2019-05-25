@@ -6,11 +6,11 @@
   * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
 * Available templates
-  * [Phys-Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys-Chem)
-  * [In-vitro](https://github.com/enanomapper/nmdataparser/wiki/In-vitro)
-  * [In-vivo](https://github.com/enanomapper/nmdataparser/wiki/In-vivo)
+  * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
+  * [In‐vitro](https://github.com/enanomapper/nmdataparser/wiki/In‐vitro)
+  * [In‐vivo](https://github.com/enanomapper/nmdataparser/wiki/In‐vivo)
 * How to
-  * [Convert Excel files to ISA-JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF)
+  * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA‐JSON-or-RDF)
   * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance)
 * Additional information
   * [How conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-conversion-works)
