@@ -13,5 +13,5 @@
   * [Convert Excel files to ISA-JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF)
   * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance)
 * Additional information
-  * [How the conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-the-conversion-works)
+  * [How conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-conversion-works)
   * [The Excel data parser](https://github.com/enanomapper/nmdataparser/wiki/The-Excel-data-parser)
