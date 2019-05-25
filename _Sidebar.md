@@ -7,5 +7,5 @@
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA-TAB_and_ISA-JSON)
 * How to
   * [Convert Excel files to ISA-JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert_Excel_files_to_ISA-JSON_or_RDF)
-  * [Import to eNanoMapper database](https://github.com/enanomapper/nmdataparser/wiki/Import_to_eNanoMapper_database)
+  * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import_to_eNanoMapper_database_instance)
 * [How the conversion works](https://github.com/enanomapper/nmdataparser/wiki/How_the_conversion_works)
