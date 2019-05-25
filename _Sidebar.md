@@ -1,1 +1,11 @@
 * [Home](https://github.com/enanomapper/nmdataparser/wiki/Home)
+* [Quick start](https://github.com/enanomapper/nmdataparser/wiki/Quick_start)
+* [Data templates](https://github.com/enanomapper/nmdataparser/wiki/Data_templates)
+  * [Introduction](https://github.com/enanomapper/nmdataparser/wiki/Introduction)
+  * [NANoREG templates structure](https://github.com/enanomapper/nmdataparser/wiki/NANoREG_templates_structure)
+  * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
+  * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA-TAB_and_ISA-JSON)
+* How to
+  * [Convert Excel files to ISA-JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert_Excel_files_to_ISA-JSON_or_RDF)
+  * [Import to eNanoMapper database](https://github.com/enanomapper/nmdataparser/wiki/Import_to_eNanoMapper_database)
+* [How the conversion works](https://github.com/enanomapper/nmdataparser/wiki/How_the_conversion_works)
