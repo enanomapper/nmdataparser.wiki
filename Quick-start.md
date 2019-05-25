@@ -4,7 +4,7 @@ Reads supported data formats (e.g. Excel + JSON configuration) and writes eNanoM
 
 * Download [enmconvertor-version.jar](https://nexus.ideaconsult.net/#nexus-search;gav~~enmconvertor~~jar~)
 
-* [More details](https://github.com/enanomapper/nmdataparser/wiki/Convert_Excel_files_to_ISA-JSON_or_RDF) 
+* [More details](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF) 
 
 * [JSON configuration keywords](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
 
