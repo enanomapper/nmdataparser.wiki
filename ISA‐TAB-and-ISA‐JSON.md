@@ -41,7 +41,7 @@ The ISA-JSON export is enabled for each [data collection in the eNanoMapper data
 
 [[images/isa_json.jpg|alt=ISA-JSON export]]
 
-Converting files into ISA-JSON format is also possible without import into the database, more information at [How to convert](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF) input files into ISA-JSON or RDF.
+Converting files into ISA-JSON format is also possible without import into the database, more information at [How to convert](Convert-Excel-files-to-ISA‐JSON-or-RDF) input files into ISA-JSON or RDF.
 
 
 ## Towards user friendly tools to generate ISA formatted files  
@@ -63,5 +63,5 @@ While not strictly following the [ISA-TAB](http://isa-tools.org/) and [ISA-TAB-N
 
 >NANoREG has produced a set of easy-to-use 'templates'. The templates have been built by experts in different fields (phys-chem, in vivo and in vitro toxicology) and are aimed at harmonising the logging of experimentally-produced data, and include meaningful and detailed information to support causal correlation analyses, modelling and Safe-by-Design (SbD).
 
-We developed tools to read the NANoREG Excel templates and convert into eNanoMapper data model. This enable import into eNanoMapper database and [conversion](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF) of the NANoREG Excel templates to ISA-JSON v1 compliant files.
+We developed tools to read the NANoREG Excel templates and convert into eNanoMapper data model. This enable import into eNanoMapper database and [conversion](Convert-Excel-files-to-ISA‐JSON-or-RDF) of the NANoREG Excel templates to ISA-JSON v1 compliant files.
 The ISA-JSON v1 files can be converted to the legacy ISA-TAB files via the Python tools available at [ISA](http://isa-tools.org/).
