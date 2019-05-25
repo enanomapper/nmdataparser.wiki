@@ -87,7 +87,9 @@ Result file (zipped) [nanowiki.cczero.4.enm.n3.zip](./examples/nanowiki.cczero.4
 
 ## For developers
 
-* ISA-JSON export software tools are available at: [ambit2-export](https://svn.code.sf.net/p/ambit/code/trunk/ambit2-all/ambit2-apps/ambit2-export/) package.
+### ISA-JSON export software tools
+
+Available from the [ambit2-export](https://svn.code.sf.net/p/ambit/code/trunk/ambit2-all/ambit2-apps/ambit2-export/) package.
  
 ````
 <dependency>
@@ -97,7 +99,7 @@ Result file (zipped) [nanowiki.cczero.4.enm.n3.zip](./examples/nanowiki.cczero.4
 </dependency>
 ````
 
-* [Excel parser](The-Excel-data-parser)
+### [Excel parser](The-Excel-data-parser)
 
 ````
 <dependency>
@@ -107,7 +109,7 @@ Result file (zipped) [nanowiki.cczero.4.enm.n3.zip](./examples/nanowiki.cczero.4
 </dependency>
 ````
 
-Maven repositories
+### Maven repositories
 
 ````
 <repository>
