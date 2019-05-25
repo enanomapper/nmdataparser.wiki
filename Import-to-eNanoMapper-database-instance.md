@@ -6,7 +6,9 @@
 
 [[images/upload_menu.png|alt=Data upload]]
 
-[Tutorial](https://github.com/enanomapper/tutorials/tree/master/Entering_and_analysing_nano_safety_data)
+## Tutorial
+
+https://github.com/enanomapper/tutorials/tree/master/Entering_and_analysing_nano_safety_data
 
 ## API
 
