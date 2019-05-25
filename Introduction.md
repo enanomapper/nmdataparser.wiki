@@ -5,12 +5,12 @@ While not strictly following the [ISA-TAB](http://isa-tools.org/) and [ISA-TAB-N
 
 See more about 
 
-* ISA-TAB and the new ISA-JSON [here](https://github.com/enanomapper/nmdataparser/wiki/ISA-TAB-and-ISA-JSON)
+* ISA-TAB and the new ISA-JSON [here](../ISA‐TAB-and-ISA‐JSON)
 
-* New [(Nano)Material schema](https://github.com/enanomapper/nmdataparser/wiki/ISA-TAB-and-ISA-JSON) for ISA-JSON  
+* New [(Nano)Material schema](../ISA‐TAB-and-ISA‐JSON) for ISA-JSON  
 
-* [How to convert](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA-JSON-or-RDF) Excel data files into ISA-JSON or RDF.
+* [How to convert](../Convert-Excel-files-to-ISA-JSON-or-RDF) Excel data files into ISA-JSON or RDF.
 
-* [How to import](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance) into [eNanoMapper database](http://ambit.sourceforge.net/enanomapper.html) instance.
+* [How to import](../Import-to-eNanoMapper-database-instance) into [eNanoMapper database](http://ambit.sourceforge.net/enanomapper.html) instance.
 
-* [How the conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-the-conversion-works)
+* [How the conversion works](../How-conversion-works)
