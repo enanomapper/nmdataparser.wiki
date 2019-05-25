@@ -7,7 +7,7 @@ The conversion relies on a common data model. The input files are parsed into th
 
 ### Excel spreadsheets
 
-eNanoMapper has developed [doi:10.3762/bjnano.6.165](http://www.beilstein-journals.org/bjnano/single/articleFullText.htm?publicId=2190-4286-6-165) a configurable Excel parser (https://github.com/enanomapper/nmdataparser), enabling import of NanoSafety Cluster Excel templates. The configuration metadata for the parser is defined in a separate file, mapping the custom spreadsheet structure into the internal eNanoMapper storage components. More details on the [parser](The-Excel-data-parser), the [configuration file syntax](JSON-configuration) , how to [convert between data formats](Convert-Excel-files-to-ISA‐JSON-or-RDF) and [how to import into the database](Import-to-eNanoMapper-database-instance).
+eNanoMapper has developed [doi:10.3762/bjnano.6.165](http://www.beilstein-journals.org/bjnano/single/articleFullText.htm?publicId=2190-4286-6-165) a configurable Excel parser (https://github.com/enanomapper/nmdataparser), enabling import of NanoSafety Cluster Excel templates. The configuration metadata for the parser is defined in a separate file, mapping the custom spreadsheet structure into the internal eNanoMapper storage components. More details on the [parser](The-Excel-data-parser), the [configuration file syntax](JSON-configuration), how to [convert between data formats](Convert-Excel-files-to-ISA‐JSON-or-RDF) and [how to import into the database](Import-to-eNanoMapper-database-instance).
 
 ### ISA-JSON
 
