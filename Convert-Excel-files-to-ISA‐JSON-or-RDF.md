@@ -25,7 +25,7 @@ usage: enmconvertor
 ````
 
 Excel spreadsheets import requires a separate JSON configuration file. More details about the [Excel parser](The-Excel-data-parser). 
-Predefined JSON configuration files for the [NANoREG templates](./index.html) are provided next to each Excel file, e.g. [INVITRO/GENOTOXICITY/COMET](https://github.com/enanomapper/nmdataparser/tree/master/enmconvertor/src/site/resources/templates/INVITRO/GENOTOXICITY/COMET).   
+Predefined JSON configuration files for the [NANoREG templates](Introduction) are provided next to each Excel file, e.g. [INVITRO/GENOTOXICITY/COMET](https://github.com/enanomapper/nmdataparser/tree/master/enmconvertor/src/site/resources/templates/INVITRO/GENOTOXICITY/COMET).   
 
 ### Supported formats
 
