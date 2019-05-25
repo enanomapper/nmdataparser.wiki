@@ -1,6 +1,6 @@
 The NANoREG templates are developed by JRC with collaboration with [FP7 NANoREG](http://www.nanoreg.eu/) project partners and released under open license at [http://www.rivm.nl/en/About_RIVM/International/International_Projects/Completed/NANoREG/NANoREG_Results_Repository_sub_page_ISA_TAB_nano_templates](http://www.rivm.nl/en/About_RIVM/International/International_Projects/Completed/NANoREG/NANoREG_Results_Repository_sub_page_ISA_TAB_nano_templates).
 
-Within eNanoMapper project (WP3 Database) the templates are analysed, [fields](http://ambit.sourceforge.net/enanomapper/templates/fields/) cleaned and [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration) files created. The number of [unique terms](http://ambit.sourceforge.net/enanomapper/templates/fields/) in the templates is over 800.
+Within eNanoMapper project (WP3 Database) the templates are analysed, [fields](http://ambit.sourceforge.net/enanomapper/templates/fields/) cleaned and [JSON configuration](../JSON-configuration) files created. The number of [unique terms](http://ambit.sourceforge.net/enanomapper/templates/fields/) in the templates is over 800.
  
 The NANoREG templates are organized as one spreadsheet per assay, multiple NM can be entered as rows. One Excel file may contain more than one assay, measuring the same endpoint.
 The metadata is organised in several groups:
