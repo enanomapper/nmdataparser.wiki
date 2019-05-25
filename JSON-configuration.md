@@ -1,5 +1,3 @@
-# JSON Configuration
-
 The JSON config file consists of several major sections (objects on the first level of the JSON schema):
 
 ## Main sections
