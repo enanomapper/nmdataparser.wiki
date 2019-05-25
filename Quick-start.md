@@ -10,7 +10,7 @@ Reads supported data formats (e.g. Excel + JSON configuration) and writes eNanoM
 
 ### Data entry templates (NEW!)
 
-[Nanomaterial characterisation and bioassay templates (based on NANoREG/JRC templates)](Home) 
+[Nanomaterial characterisation and bioassay templates (based on NANoREG/JRC templates)](Introduction) 
 
 ### For developers
 
