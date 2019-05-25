@@ -32,12 +32,12 @@ Predefined JSON configuration files for the [NANoREG templates](Introduction) ar
 ````
 java -jar enmconvertor.jar -L
 
-	(RW)	xls		Excel (.xls) spreadsheet, requires JSON configuration file (option -x)
+	(RW)	xls	Excel (.xls) spreadsheet, requires JSON configuration file (option -x)
 	(RW)	xlsx	Excel (.xlsx) spreadsheet, requires JSON configuration file (option -x)
 	(RW)	json	AMBIT JSON
-	(RW)	rdf		eNanoMapper RDF (based on BioAssayOntology RDF)
-	(W)		isa		ISA-JSON v1 (see https://github.com/ISA-tools/isa-api)
-	(R)		NWrdf	NanoWiki RDF (Semantic Media Wiki RDF export)
+	(RW)	rdf	eNanoMapper RDF (based on BioAssayOntology RDF)
+	(W)	isa	ISA-JSON v1 (see https://github.com/ISA-tools/isa-api)
+	(R)	NWrdf	NanoWiki RDF (Semantic Media Wiki RDF export)
 
 ````
 
