@@ -5,6 +5,9 @@
   * [NANoREG templates structure](https://github.com/enanomapper/nmdataparser/wiki/NANoREG-templates-structure)
   * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
+* NMDataParser JSON Configuration
+  * Main sections
+  * Excel Data Location
 * Available templates
   * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
   * [In‐vitro](https://github.com/enanomapper/nmdataparser/wiki/In‐vitro)
