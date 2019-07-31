@@ -6,7 +6,7 @@
   * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
 * Parser JSON Configuration
-  * JSON Main sections
+  * [JSON Main sections](https://github.com/enanomapper/nmdataparser/wiki/JSON-Main-Sections)
   * Excel Data Location
 * Available templates
   * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
