@@ -11,3 +11,49 @@ Defines the reading (data locations) of the basic fields of a substance record.
 
 ### **PROTOCOL_APPLICATIONS** section 
 Defines how to read an array of ProtocolApplication objects which are included in the SubtsanceRecord object defined in the previous section.
+
+````
+{
+	"TEMPLATE_INFO" : 
+	{
+		"NAME" : "NanoReg",		
+		"VERSION" : "TEM",
+		"TYPE" : 1,
+		"ALLOW_QUALIFIER_IN_VALUE_CELL" : 1
+	},
+	
+	"DATA_ACCESS" : 
+	{
+		"ITERATION" : "ROW_SINGLE",
+		"SHEET_INDEX" : 1,
+		"START_ROW" : 5,		
+		"RECOGNITION" : "BY_INDEX",
+		...
+	},
+
+	"SUBSTANCE_RECORD":
+	{
+		"COMPANY_NAME" : 
+		{
+			"COLUMN_INDEX" : 3,
+		},
+		
+		"OWNER_NAME" : 
+		{
+			"COLUMN_INDEX" : 4,			
+		},		
+		
+		"SUBSTANCE_TYPE" : 
+		{
+			"COLUMN_INDEX" : "B"	
+		},
+		
+		"OWNER_UUID" : 
+		{
+			"COLUMN_INDEX" : 5
+		},
+
+		...		
+	}
+}
+````
