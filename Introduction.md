@@ -1,4 +1,4 @@
-The Excel templates are automatically regenerated based on fields defined in the [**NANoREG templates**](http://www.rivm.nl/en/About_RIVM/International/International_Projects/Completed/NANoREG/NANoREG_Results_Repository_sub_page_ISA_TAB_nano_templates). 
+The Excel templates are automatically generated based on fields defined in the [**NANoREG templates**](http://www.rivm.nl/en/About_RIVM/International/International_Projects/Completed/NANoREG/NANoREG_Results_Repository_sub_page_ISA_TAB_nano_templates). 
 The generation process includes cleaning of the JRC fields and facilitates the automatic generation of [JSON configuration files](JSON-configuration), necessary to enable import into an [eNanoMapper database instance](https://data.enanomapper.net)
 
 While not strictly following the [ISA-TAB](http://isa-tools.org/) and [ISA-TAB-Nano](https://wiki.nci.nih.gov/display/icr/isa-tab-nano) formats, the NANoREG templates have been designed around `ISA-Tab-logic`, i.e. structuring the data in investigation-study-assay related groups.
