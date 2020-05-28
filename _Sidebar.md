@@ -7,7 +7,10 @@
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
 * Parser configuration via JSON
   * [JSON Main sections](https://github.com/enanomapper/nmdataparser/wiki/JSON-Main-Sections)
-  * Excel Data Location
+  * [Excel Data Location (EDL)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EDL)
+  * [Iteration modes](https://github.com/enanomapper/nmdataparser/wiki/JSON-Iteration)
+  * [Substances & Protocol Applications](https://github.com/enanomapper/nmdataparser/wiki/JSON-SubstancesProtocols)
+  * [Effect Blocks](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks)
 * Available templates
   * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
   * [In‐vitro](https://github.com/enanomapper/nmdataparser/wiki/In‐vitro)
