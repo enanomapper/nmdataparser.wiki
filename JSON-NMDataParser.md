@@ -11,4 +11,4 @@ Upload of NM data from various spreadsheet templates;
 * Capsulation/hiding of the original raw data details (when needed);
 * Open source;
 
-NMDataParser configuration syntax is based solely on the simplicity of JSON format. JSON (JavaScript Object Notation) is an open standard data interchange file format used to store and transmit data objects consisting of attribute–value pairs and array data types. Some of the main characteristics of the JSON format are: human-readable, lightweight, text-based, programming language independent syntax, very common data format, diverse range of applications, serving as a replacement for XML, defines a small set of structuring rules for the portable representation of structured data
+NMDataParser configuration syntax is based solely on the simplicity of JSON format. JSON (JavaScript Object Notation) is an open standard data interchange file format used to store and transmit data objects consisting of attribute–value pairs and array data types. JSON format is also human-readable, lightweight, text-based and language independent syntax.
