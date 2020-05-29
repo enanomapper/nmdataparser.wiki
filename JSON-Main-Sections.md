@@ -34,46 +34,251 @@ The last major section on the first JSON level, **PROTOCOL_APPLICATIONS**, confi
 
 ````
 {
-	"TEMPLATE_INFO" : 
-	{
-		"NAME" : "NanoReg",		
-		"VERSION" : "TEM",
-		"TYPE" : 1,
-		"ALLOW_QUALIFIER_IN_VALUE_CELL" : 1
-	},
-	
-	"DATA_ACCESS" : 
-	{
-		"ITERATION" : "ROW_SINGLE",
-		"SHEET_INDEX" : 1,
-		"START_ROW" : 5,		
-		"RECOGNITION" : "BY_INDEX",
-		...
+	"TEMPLATE_INFO": {
+		"NAME": "Test1",
+		"VERSION": "version 1",
+		"TYPE": 1,
+		"ALLOW_QUALIFIER_IN_VALUE_CELL": 1
 	},
 
-	"SUBSTANCE_RECORD":
+	"DATA_ACCESS": {
+		"ITERATION": "ROW_SINGLE",
+		"SHEET_INDEX": 1,
+		"START_ROW": 2,
+		"END_ROW": 4,
+
+		"START_HEADER_ROW": 1,
+		"END_HEADER_ROW": 1,
+		"ALLOW_EMPTY": true,
+		"RECOGNITION": "BY_INDEX",
+
+		"VARIABLES": 
+		{
+			"var1": {
+				"ITERATION" : "ABSOLUTE_LOCATION",
+				"COLUMN_INDEX" : "C",
+				"ROW_INDEX" : 10
+			},
+			
+			"var2": {
+				"COLUMN_INDEX" : "B"
+			},
+			
+			"topCategory": {
+				"ITERATION" : "ABSOLUTE_LOCATION",				
+				"COLUMN_INDEX" : "E" ,
+				"ROW_INDEX" : 10
+			}
+		}
+
+	},
+
+	"PARALLEL_SHEETS": [{
+			"ITERATION": "ROW_SINGLE",
+			"SHEET_INDEX": 2,
+			"START_ROW": 2,
+			"START_HEADER_ROW": 1,
+			"END_HEADER_ROW": 1,
+			"ALLOW_EMPTY": true,
+			"RECOGNITION": "BY_INDEX"
+		}
+	],
+
+	"SUBSTANCE_RECORD": 
 	{
-		"COMPANY_NAME" : 
-		{
-			"COLUMN_INDEX" : 3,
+		"SUBSTANCE_NAME": {
+			"COLUMN_INDEX": "D"
+		},
+				
+		"SUBSTANCE_TYPE": "NPO_1317",
+
+		"OWNER_UUID": {
+			"COLUMN_INDEX": "C"
 		},
 		
-		"OWNER_NAME" : 
-		{
-			"COLUMN_INDEX" : 4,			
-		},		
-		
-		"SUBSTANCE_TYPE" : 
-		{
-			"COLUMN_INDEX" : "B"	
+		"OWNER_NAME" : "test-owner-name",
+
+		"SUBSTANCE_UUID": {
+			"COLUMN_INDEX": "D"
 		},
 		
-		"OWNER_UUID" : 
-		{
-			"COLUMN_INDEX" : 5
+		"REFERENCE_SUBSTANCE_UUID": {
+			"ITERATION" : "ABSOLUTE_LOCATION",
+			"COLUMN_INDEX": "D",
+			"ROW_INDEX" : 10
 		},
 
-		...		
+		"PUBLIC_NAME": {
+			"COLUMN_INDEX": "A"
+		},
+		
+		"ID_SUBSTANCE": 123456,
+
+		
+		"EXTERNAL_IDENTIFIERS": [
+			{
+				"TYPE": "ID1",
+				"ID":{
+					"COLUMN_INDEX": "F"
+				}
+			},
+			{
+				"TYPE": "ID2",
+				"ID":{
+					"COLUMN_INDEX": "G"
+				}
+			}
+		],
+
+		"COMPOSITION": [
+			{
+				"CONTENT": {
+					"COLUMN_INDEX": "T"
+				},
+				
+				"FORMAT" : {
+					"COLUMN_INDEX": "U"
+				},
+				
+				"FORMULA" : {
+					"COLUMN_INDEX": "V"
+				},
+				
+				"SMILES" : {
+					"COLUMN_INDEX": "W"
+				},
+				
+				"INCHI" : {
+					"COLUMN_INDEX": "X"
+				},
+				
+				"INCHI_KEY" : {
+					"COLUMN_INDEX": "Y"
+				}
+			}
+		]
+
+	},
+
+	"PROTOCOL_APPLICATIONS": [
+	{
+		"PROTOCOL_APPLICATION_UUID" : {
+			"COLUMN_INDEX": "H"
+		},
+		
+		"INVESTIGATION_UUID" : "test-investigation-uuid",
+				
+		"ASSAY_UUID" : "test-assay-uuid",
+		
+		"PROTOCOL_ENDPOINT" : "test-protocol-endpoint",
+		
+		"PROTOCOL_TOP_CATEGORY" : {
+			"ITERATION" : "VARIABLE",
+			"VARIABLE_KEY" : "topCategory"
+		},
+		
+		"PROTOCOL_CATEGORY_CODE" : "test-category-code",
+		
+		"CITATION_TITLE": {
+			"COLUMN_INDEX": "I"
+		},
+
+		"CITATION_YEAR": {
+			"COLUMN_INDEX": "J"
+		},
+
+		"CITATION_OWNER": {
+			"COLUMN_INDEX": "K"
+		},
+
+
+		"INTERPRETATION_RESULT": {
+			"COLUMN_INDEX": "L"
+		},
+
+		"INTERPRETATION_CRITERIA": {
+			"COLUMN_INDEX": "M"
+		},
+
+
+		"PROTOCOL_GUIDELINE": {
+			"guideline1": {
+				"COLUMN_INDEX": "N"
+			},
+
+			"guideline2": {
+				"COLUMN_INDEX": "O"
+			}
+		},
+		
+		"PARAMETERS": {
+			"par1": {
+				"COLUMN_INDEX": "P"
+			},
+
+			"par2": {
+				"COLUMN_INDEX": "Q"
+			}
+		},
+
+
+		"EFFECTS": 
+		[
+			{
+				"ENDPOINT": "Size",
+				
+				"ENDPOINT_TYPE": "Average",
+			
+				"VALUE": {
+					"COLUMN_INDEX": "R"
+				},
+
+				"CONDITIONS": {
+					"cond1": "cond1-val"
+				}
+			},
+			{
+				"ENDPOINT": "Eff1",
+			
+				"VALUE": {
+					"COLUMN_INDEX": "AD"
+				},
+				
+				"ERR_VALUE": {
+					"COLUMN_INDEX": "AE"
+				},
+
+				"CONDITIONS": {
+					"cond11": {
+						"COLUMN_INDEX": "AF"
+					},
+					"cond12": {
+						"COLUMN_INDEX": "AG"
+					}
+				}
+			},
+			{
+				"ENDPOINT": "Eff2",
+			
+				"VALUE": {
+					"COLUMN_INDEX": "AH"
+				},
+				
+				"ERR_VALUE": {
+					"COLUMN_INDEX": "AE"
+				},
+
+				"CONDITIONS": {
+					"cond21": {
+						"COLUMN_INDEX": "AI"
+					}
+				}
+			}
+		]
+
 	}
+	]
+
 }
+
 ````
