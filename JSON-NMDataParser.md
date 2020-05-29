@@ -1,6 +1,9 @@
 NMDataParser is a generic configurable excel sheet parser which enables import of the data, stored in a excel spreadsheet file. NMDataParser accommodates different row-based, column-based or mixed organizations of the data. The parser configuration is defined in a separate JSON file, mapping the custom spreadsheet structure into the internal eNanoMapper data model storage components such as: “Substance”, “Protocol Application”, “Measurement”, “Parameters” and “Conditions”.
 
 MDataParser is an open source library developed in Java on top of the Ambit data model and with extensive use of Apache POI library.
+The parser works with a simple input: a spreadsheet (excel) file and a JSON configuration file. As a result, an iterator to a list of substances (i.e. instances of Java class SubstanceRecord from Ambit/Java data model) are returned.
+
+[[images/nmparser01.png|alt=NMDataParser principle work]]
 
 The full power of NMDataParser is unleashed through a JSON configuration of the parsing process i.e. the user has to define how the excel data will be mapped onto the eNanoMapper/Ambit data model. A comprehensive understanding of the data model is mandatory (see section [eNanoMapper Data Model](https://github.com/enanomapper/nmdataparser/wiki/eNanoMapper-Data-Model)) for the efficient usage of the NMDataParser and optimal setting the parsing process (i.e. database import). The JSON syntax was enriched with flexible options in order to map various scenarios of the most popular excel files templates used for storing experimental data and meta data from majority of the NSC projects. The main features NMDataParser JSON configuration are:
 Upload of NM data from various spreadsheet templates;
