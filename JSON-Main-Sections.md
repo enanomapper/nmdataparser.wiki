@@ -32,6 +32,8 @@ Section **DATA_ACCESS** defines the basic access to the spreadsheet template inf
 The last major section on the first JSON level, **PROTOCOL_APPLICATIONS**, configures how to read an array of ProtocolApplication objects which are included in the SubtsanceRecord object defined in the previous section. 
  **PROTOCOL_APPLICATIONS** in an array of Protocol Application configurations. These Protocol Applications are associated with the Substance Record object, defined in the previous section.
 
+Example configuration with test data illustrating the major JSON sections:
+
 ````
 {
 	"TEMPLATE_INFO": {
@@ -72,17 +74,6 @@ The last major section on the first JSON level, **PROTOCOL_APPLICATIONS**, confi
 		}
 
 	},
-
-	"PARALLEL_SHEETS": [{
-			"ITERATION": "ROW_SINGLE",
-			"SHEET_INDEX": 2,
-			"START_ROW": 2,
-			"START_HEADER_ROW": 1,
-			"END_HEADER_ROW": 1,
-			"ALLOW_EMPTY": true,
-			"RECOGNITION": "BY_INDEX"
-		}
-	],
 
 	"SUBSTANCE_RECORD": 
 	{
