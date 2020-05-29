@@ -1,1 +1,5 @@
-eNM Data Model (TBD)
+eNanoMapper/Ambit system was developed so that to its data model can efficiently handle information about the substances and nanomaterials (NM) in a more universal way providing interoperability with various formats and serializations. Ambit fully supports IUCLID format which is especially fit for regulatory purposes as well as for the complex data organization of the experimental graph utilized in ISA-TAB format. These are powerful features enabling efficient handling of NM materials data in a generic fashion. The eNanoMapper/Ambit data model is outlined in following figure:
+
+[[images/AmbitDataModel.png|alt=eNanoMapper/Ambit data model]]
+
+It is comprised by a variety of data component (entities) serving different roles for the formalization, encapsulation and sterilization of bits of information about particular substance/nanomaterial from the reality. Each component (entity) of the data model (Figure 2) can be treated and represented via: (1) a table/tables (or part of a table) from a relation database or (2) Java class/classes - another flexible approaches to handle the data. This dual handling the data model is the basis of Ambit chemoinformatics/nanoinformatics platform and is used for implementing the core functionalities and the Ambit REST API.
