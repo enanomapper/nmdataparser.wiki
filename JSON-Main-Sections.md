@@ -1,16 +1,36 @@
-The JSON config file consists of several major sections (objects on the first level of the JSON schema):
+
+
+The NMDataParser JSON configuration syntax includes a set of keywords, specifying different strategies for reading the data from one or several excel sheets, as well as allowing combination of the excel structures (sheets, rows, columns, blocks of cells and cells) into the eNanoMapper data model. The JSON configuration file consists of several major sections which are objects on the first level of JSON schema: 
+
+````
+"TEMPLATE_INFO": {
+		...
+},
+"DATA_ACCESS": {
+	...
+},
+"SUBSTANCE_RECORD": {
+	...
+},
+"PROTOCOL_APPLICATIONS": [
+	...
+]
+````
+
 
 ### **TEMPLATE_INFO** section 
-Defines basic info for the data format being imported. Intended mainly for internal usage. This section contains the options: **NAME**, **VERSION** and **TYPE**.
+**TEMPLATE_INFO** is the first section and used for technical (administrative) purposes only. This section contains attributes like: **NAME**, **VERSION** and **TYPE**.
 
 ### **DATA_ACCESS** section 
-defines the basic access to the excel file
+
+Section **DATA_ACCESS** defines the basic access to the spreadsheet template information i.e. how data for the substance records (nanomaterials) is iterated.
  
 ### **SUBSTANCE_RECORD** section 
-Defines the reading (data locations) of the basic fields of a substance record. 
+**SUBSTANCE_RECORD** is a section that defines [data locations](JSON-EDL) of the basic fields (components) of a substance record from the data model. 
 
 ### **PROTOCOL_APPLICATIONS** section 
-Defines how to read an array of ProtocolApplication objects which are included in the SubtsanceRecord object defined in the previous section.
+The last major section on the first JSON level, **PROTOCOL_APPLICATIONS**, configures how to read an array of ProtocolApplication objects which are included in the SubtsanceRecord object defined in the previous section. 
+ **PROTOCOL_APPLICATIONS** in an array of Protocol Application configurations. These Protocol Applications are associated with the Substance Record object, defined in the previous section.
 
 ````
 {
