@@ -12,3 +12,5 @@ Upload of NM data from various spreadsheet templates;
 * Open source;
 
 NMDataParser configuration syntax is based solely on the simplicity of [JSON](https://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf) format. JSON (JavaScript Object Notation) is an open standard data interchange file format used to store and transmit data objects consisting of attribute–value pairs and array data types. JSON format is also human-readable, lightweight, text-based and language independent syntax.
+
+[Next: JSON-Main-Sections](JSON-Main-Sections)
