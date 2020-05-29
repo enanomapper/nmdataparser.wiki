@@ -5,6 +5,7 @@
   * [NANoREG templates structure](https://github.com/enanomapper/nmdataparser/wiki/NANoREG-templates-structure)
   * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
+* [eNanoMapper Data Model](https://github.com/enanomapper/nmdataparser/wiki/eNanoMapper-Data-Model)
 * Parser configuration via JSON
   * [NMDataParser](https://github.com/enanomapper/nmdataparser/wiki/JSON-NMDataParser)
   * [JSON Main sections](https://github.com/enanomapper/nmdataparser/wiki/JSON-Main-Sections)
