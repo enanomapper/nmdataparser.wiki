@@ -23,3 +23,4 @@ ROW_SINGLE mode is predominantly used mode for the NSC templates (see figure bel
 [[images/jsonconfig/jsonCfg02.PNG|alt=iteration in mode ROW_SINLGE]]
 
 
+[**Next: Substances & Protocol Applications**](JSON-SubstancesProtocols)
