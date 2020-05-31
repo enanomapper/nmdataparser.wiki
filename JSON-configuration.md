@@ -95,4 +95,5 @@ This is an array of sections , defining the excel data locations for reading of 
 #### **EFFECTS [ ]**	
 This is an array of sections. Each section defines data structures (effect record) for particular measurements and includes following excel data locations: `SAMPLE_ID`, `ENDPOINT`, `LO_VALUE`, `UP_VALUE`, `ERR_VALUE`, `TEXT_VALUE`, `VALUE`, `LO_QUALIFIER`, `UP_QUALIFIER`, `ERR_QUALIFIER`, `UNIT`, `CONDITIONS` (an array of data locations)
 
-#### `REPOSITORY`	A JSON structure for defining preconfigured data (e.g. protocol, parameters) to be read directly from the JSON file into the data classes. 
+#### **REPOSITORY**
+A JSON structure for defining preconfigured data (e.g. protocol, parameters) to be read directly from the JSON file into the data classes. 
