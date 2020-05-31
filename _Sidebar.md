@@ -13,6 +13,7 @@
   * [Iteration modes](https://github.com/enanomapper/nmdataparser/wiki/JSON-Iteration)
   * [Substances & Protocol Applications](https://github.com/enanomapper/nmdataparser/wiki/JSON-SubstancesProtocols)
   * [Effect Blocks](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks)
+  * [Variables](https://github.com/enanomapper/nmdataparser/wiki/JSON-Variables)
   * [Excel Data Location II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EDL-Advanced)
   * [Effect Blocks II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks-Advanced)
 * Available templates
