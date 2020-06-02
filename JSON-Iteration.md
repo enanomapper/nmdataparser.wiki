@@ -27,7 +27,7 @@ ROW_SINGLE mode is predominantly used mode for the NSC templates (see figure bel
 In iteration mode ROW_MULTI_DYNAMIC, a dynamic number of rows are used to load a Substance record and the number of rows may vary for each record. JSON field DYNAMIC_ITERATION defines how dynamic iteration is performed in mode i.e. how the end of the dynamic groups of rows is recognized. Two possible criterions for row group recognition are implemented: NEXT_NOT_EMPTY or NEXT_DIFFERENT_VALUE where attribute DYNAMIC_ITERATION_COLUMN_INDEX defines the column used for dynamic iteration recognition.
 In iteration mode ROW_MULTI_FIXED, a fixed number of rows are used to load a Substance record.
 
-[[images/jsonconfig/jsonCfg04.PNG|alt=iteration in mode ROW_SINLGE]]
+[[images/jsonconfig/jsonCfg04.PNG|alt=iteration in mode ROW_MULTI_DYNAMIC]]
 
 The dynamic modes are intended for loading Effect Blocks defined within the loaded set of rows (dynamic or fixed number). For example complex HTS Excel files can be configured in this manner (see section [Effect Blocks II (advanced)](JSON-EffectBlocks-Advanced)). The SUBSTANCE_RECORD and EFFECTS sections are using only the first row of the loaded dynamic (or fixed) list of rows (i.e. these sections are treated as if in mode ROW_SINGLE).
 
