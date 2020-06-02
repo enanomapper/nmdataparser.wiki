@@ -276,7 +276,7 @@ Example configuration with test data illustrating the major JSON sections:
 
 ### **Additional sections** (JSON objects on first level) 
 
-**PARALLEL_SHEETS** is an array of sections similar to section DATA_ACCESS that define a simultaneous reading of several sheets together with the primary sheet. Data access for other sheets (additional secondary sheets) is set in JSON array section PARALLEL_SHEETS analogously to this section. For simultaneous access to several sheet from one excel file, we use PARALLEL_SHEET section. PARALLEL_SHEETS is intended to be used in mode ROW_SINGLE 
+**PARALLEL_SHEETS** is an array of sections similar to section DATA_ACCESS that define a simultaneous reading of several sheets together with the primary sheet. Data access for other sheets (additional secondary sheets) is set in JSON array section PARALLEL_SHEETS analogously to this section. For simultaneous access to several sheet from one excel file, we use PARALLEL_SHEET section. PARALLEL_SHEETS is intended to be used in mode ROW_SINGLE. 
 
 ````
 	"PARALLEL_SHEETS": [{
@@ -290,5 +290,8 @@ Example configuration with test data illustrating the major JSON sections:
 		}
 	],
 ````
+
+It is expected that there is a 'perfect' synchronization between the parallel sheets. This means that  for each parallel sheet, the n-th row counted from the START_ROW will be assigned to the n-th Substance Record impoerted. It is allowed different starting rows (attribute START_ROW) for the different parallel sheets. 
+
 
 [**Next: Excel Data Locations**](JSON-EDL)
