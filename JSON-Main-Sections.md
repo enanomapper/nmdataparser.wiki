@@ -291,7 +291,18 @@ Example configuration with test data illustrating the major JSON sections:
 	],
 ````
 
-It is expected that there is a 'perfect' synchronization between the parallel sheets. This means that  for each parallel sheet, the n-th row counted from the START_ROW will be assigned to the n-th Substance Record impoerted. It is allowed different starting rows (attribute START_ROW) for the different parallel sheets. 
+It is expected that there is a 'perfect' synchronization between the parallel sheets. This means that  for each parallel sheet, the n-th row counted from the START_ROW will be assigned to the n-th Substance Record imported. It is allowed different starting rows (attribute START_ROW) for the different parallel sheets. 
 
+
+**SUBSTANCE_RECORD_MAP** is a specialized section used only for iteration mode SUBSTANCE_RECORD_MAP. 
+
+````
+	"SUBSTANCE_RECORD_MAP" : 
+	{
+		 "MAP_ELEMENT" : "SUBSTANCE_NAME",
+		 "SUBSTANCE_NAME": ["C1","C2","C3","C4"]
+	},
+````
+In this case section **SUBSTANCE_RECORD** is not used.
 
 [**Next: Excel Data Locations**](JSON-EDL)
