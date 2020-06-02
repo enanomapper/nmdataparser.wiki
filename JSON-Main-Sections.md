@@ -274,4 +274,4 @@ Example configuration with test data illustrating the major JSON sections:
 
 ````
 
-[**Next: JSON Main Sections**](JSON-EDL)
+[**Next: Excel Data Locations**](JSON-EDL)
