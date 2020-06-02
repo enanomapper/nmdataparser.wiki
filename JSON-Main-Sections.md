@@ -274,4 +274,21 @@ Example configuration with test data illustrating the major JSON sections:
 
 ````
 
+### **Additional sections** (JSON objects on first level) 
+
+**PARALLEL_SHEETS** is an array of sections similar to section DATA_ACCESS that define a simultaneous reading of several sheets together with the primary sheet. Data access for other sheets (additional secondary sheets) is set in JSON array section PARALLEL_SHEETS analogously to this section. For simultaneous access to several sheet from one excel file, we use PARALLEL_SHEET section. PARALLEL_SHEETS is intended to be used in mode ROW_SINGLE 
+
+````
+	"PARALLEL_SHEETS": [{
+			"ITERATION": "ROW_SINGLE",
+			"SHEET_INDEX": 2,
+			"START_ROW": 2,
+			"START_HEADER_ROW": 1,
+			"END_HEADER_ROW": 1,
+			"ALLOW_EMPTY": true,
+			"RECOGNITION": "BY_INDEX"
+		}
+	],
+````
+
 [**Next: Excel Data Locations**](JSON-EDL)
