@@ -22,5 +22,11 @@ ROW_SINGLE mode is predominantly used mode for the NSC templates (see figure bel
 
 [[images/jsonconfig/jsonCfg02.PNG|alt=iteration in mode ROW_SINLGE]]
 
+### Dynamic iteration modes
+
+In iteration mode ROW_MULTI_DYNAMIC, several rows are read at once where the criterion for row group recognition is: NEXT_NOT_EMPTY or NEXT_DIFFERENT_VALUE.
+DYNAMIC_ITERATION_COLUMN_INDEX The index of the column used for dynamic iteration.
+
+
 
 [**Next: Substances & Protocol Applications**](JSON-SubstancesProtocols)
