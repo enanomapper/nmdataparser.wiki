@@ -1,7 +1,7 @@
 
 Most of the attributes in a JSON configuration are based on the concept of Excel Data Location (EDL). EDL is a small JSON section (object) that specifies particular location in the excel workbook. EDL is like an excel internal “coordinates” which say where and how to extract particular piece of information.
 
-[[images/jsonconfig/jsonCfg-EDL.png|alt=eNanoMapper/Ambit data model]]
+[[images/jsonconfig/jsonCfg-EDL.png|alt=Excel Data Location definition]]
 
 All major sections of the JSON parser configuration define attributes for particular components of the eNanoMapper/Ambit data model in the form:
 ````
