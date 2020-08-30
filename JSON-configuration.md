@@ -1,3 +1,5 @@
+This is a quick overview of the most popular JSON attributes (JSON sections/keys) used for NMDataParser configuration. Full description of the NMDataParser JSON configuration is given in wiki section **Parser configuration via JSON**
+
 The JSON config file consists of several major sections (objects on the first level of the JSON schema):
 
 ## Main sections
