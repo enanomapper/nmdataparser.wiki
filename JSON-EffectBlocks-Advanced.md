@@ -34,6 +34,6 @@ Most often the value group spans a single column (or single row) as shown in the
 Figure below demonstrates variability of parameter assigning. Concentrations are spanned in parallel with the measurement values, hence ASSIGN_TO_VALUE mode is applied. Exposure time is the same for the entire sub-block, hence ASSIGN_TO_SUBBLOCK mode is used. 
 If needed, additional Boolean attributes FIX_ROW_POS_TO_START_VALUE and FIX_COLUMN_POS_TO_START_VALUE can be used to fix one of the dimensions (columns or rows) to the beginning cell of the value group as it is done for the “Replicate” condition from the example shown below.
 
-[[images/jsonconfig/jsonCfgEB04.PNG|alt=Setting column shifts]]
+[[images/jsonconfig/jsonCfgEB04.PNG|alt=Relative addressing of parameters]]
 
 
