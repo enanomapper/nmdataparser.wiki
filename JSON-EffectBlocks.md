@@ -37,7 +37,7 @@ Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL obj
 | SUBBLOCK_SIZE_COLUMNS | number of columns contained in one sub-block |
 
 
-EFFECTS BLOCK also includes an array section VALUE_GROUPS. For a correct configuration of the sub-blocks, the same number of rows and columns in each sub-block and distances between them are needed (i.e. correct spreadsheet generation is mandatory). Section 
+EFFECTS BLOCK also includes an array section VALUE_GROUPS. For a correct configuration of the sub-blocks, the same number of rows and columns in each sub-block and distances (column/row shifts and padding) between them are needed i.e. correct spreadsheet generation is mandatory. Section 
 [Effect Blocks Advanced](JSON-EffectBlocks-Advanced) describes in detail the advanced utilization of effect blocks 
 
 [**Next: Variables**](JSON-Variables)
