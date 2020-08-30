@@ -6,7 +6,29 @@ The CFE (Colony Forming Efficiency) assay is performed using 2 replicates, 2 dif
 
 NMDataParser supports several levels of block data aggregation which allows very complex spreadsheet data organizations to be mapped onto the eNanoMapper data model. Each block can be divided into rectangular grid of sub-blocks. Each sub-block can contain several value groups. Each value group is a set of measurements where each measurement is associated with a list of experimental conditions called in this context parameters of the value group (not to be confused with the parameters of the Protocol Applications).
 
-EFFECTS BLOCK is a single JSON object or an array. Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL object, several attributes to define the sub-blocks grid: 
+EFFECTS_BLOCK attribute is a single JSON object or an array. This means that it may be defined with  JSON syntax:
+````
+"EFFECTS_BLOCK": [
+	{
+		...
+	}.
+	{
+		...
+	}
+]
+````
+
+as well as with syntax:
+
+````
+"EFFECTS_BLOCK":{
+	...	
+}
+````
+
+
+
+Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL object, several attributes to define the sub-blocks grid: 
 |JSON attribute  | meaning  |
 |:-------------|-------------|
 |ROW_SUBBLOCKS | number of individual sub-blocks in the main effect block in a row (line) |
