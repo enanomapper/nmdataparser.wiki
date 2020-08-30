@@ -28,7 +28,7 @@ as well as with syntax:
 
 
 
-Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL object, several attributes to define the sub-blocks grid: 
+Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL object and several attributes to define the sub-blocks grid: 
 |JSON attribute  | meaning  |
 |:-------------|-------------|
 |ROW_SUBBLOCKS | number of individual sub-blocks in the main effect block in a row (line) |
