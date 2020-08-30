@@ -9,6 +9,8 @@ In a particular sub-block, each element of the VALUE_GROUPS array describes the 
 
 [[images/jsonconfig/jsonCfgEB01.PNG|alt=JSON configuration of an EFFECT_BLOCK]]
 
+The effects block is placed in a particular element of the PROTOCOL_APPLICATIONS[] JSON array. Therefore the protocol application parameters for each experimental value are the same for entire effect block (i.e. for each value in each value group in each sub-block). However the experimental conditions  for each value are varying according to the definition of the VALUE_GROUP parameters (should  not be confused with the parameters of the Protocol Application).
+
 The NMDataParser supports expressions with predefined variables to allow a more flexible definition of the blocks, sub-blocks and value groups. For example, SUBBLOCK_SIZE_ROWS attribute (the vertical size of each sub-block) is equal to 4 + number of concentrations used in the CFE assay. 
 
 The following expression is used: **2 + Concentrations.size() + 2** i.e. count 2 rows above and 2 rows beneath the main group of measurements spanning all concentration values: 0.01, 0.1, 0.3 ,…,75 ug/cm2. 
