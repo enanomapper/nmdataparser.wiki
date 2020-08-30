@@ -19,6 +19,13 @@ Hard coding the block and sub-block sizes is always an option (e.g. use directly
 
 [[images/jsonconfig/jsonCfgEB02.PNG|alt=Sub-block definition]]
 
+Following table summarizes the fields needed for configuration of a value group. 
+
+
+Most often the value group spans a single column (or single row) as shown in the examples below. However, it is possible to handle even more complex cases where a given value group spans a block of Excel cells containing more than one column/row and describes several different endpoints within the same Protocol Application. Figure below illustrates the relative addressing of the position of the error values for a value group of measurements of the CFE assay. The value group is defined in the fourth column of the sub-block (START_COLUMN = END_COLUMN = 4) while the error values are placed in the column left to the values i.e. ERROR_COLUMN_SHIFT = 1 and ERROR_ROW_SHIFT = 0 (is omitted in this case since it is the default value 0). The error shifts are always defined in assigning mode ASSIGN_TO_VALUE.
+
+[[images/jsonconfig/jsonCfgEB03.PNG|alt=Setting column shifts]]
+
 
 
 
