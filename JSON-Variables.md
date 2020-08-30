@@ -57,3 +57,5 @@ For example (see figure below) it is quite common in the IOM-nanoEHS templates t
 
 [[images/jsonconfig/jsonCfgEB05.PNG|alt=Variable mapping use]]
 
+[**Next: Iteration modes**](JSON-EDL-Advanced)
+
