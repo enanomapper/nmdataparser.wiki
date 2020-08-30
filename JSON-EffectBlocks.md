@@ -17,4 +17,4 @@ EFFECTS BLOCK is a single JSON object or an array. Each EFFECTS BLOCK is defined
 
 EFFECTS BLOCK also includes an array section VALUE_GROUPS. For a correct configuration of the sub-blocks, the same number of rows and columns in each sub-block and distances between them are needed (i.e. correct spreadsheet generation is mandatory).
 
-
+[**Next: Variables**](JSON-Variables)
