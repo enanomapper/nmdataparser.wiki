@@ -38,6 +38,6 @@ Each EFFECTS BLOCK is defined by its LOCATION attribute configured as an EDL obj
 
 
 EFFECTS BLOCK also includes an array section VALUE_GROUPS. For a correct configuration of the sub-blocks, the same number of rows and columns in each sub-block and distances (column/row shifts and padding) between them are needed i.e. correct spreadsheet generation is mandatory. Section 
-[Effect Blocks Advanced](JSON-EffectBlocks-Advanced) describes in detail the advanced utilization of effect blocks 
+[Effect Blocks Advanced](JSON-EffectBlocks-Advanced) describes in detail the advanced utilization of effect blocks. For the purpose of efficient configuration of complex data organizations in effect blocks, the JSON syntax for handling of variables is introduced.
 
 [**Next: Variables**](JSON-Variables)
