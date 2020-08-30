@@ -36,6 +36,13 @@ Following table summarizes the fields needed for configuration of a value group.
 |END_ROW	|the end row of the value group|
 
 
+The EDLs for value groups parameters (i.e. the experimental conditions) and some other effect blocks attributes use four different types of Excel data addressing called “assigning” defined be the attributes COLUMN_POS and ROW_POS. Basically the assigning defines what element of the effect block will be used as a starting point for the “coordinate system” used for relative addressing (i.e. defined the context for COLUMN_POS and ROW_POS) within the Excel sheet. The supported assigning types are: 
+* **ASSIGN_TO_EXCEL_SHEET** – parameter location is an address defined in the manner of basic EDL i.e. in terms of Excel sheets indices, column indices  and row indices;
+* **ASSIGN_TO_VALUE** - parameter location is defined as relative shifts to the current individual value from the value group. 
+* **ASSIGN_TO_SUBBLOCK** - parameter location is defined as relative shifts to the beginning the current sub-block.
+* **ASSIGN_TO_BLOCK** – parameter location is defined as relative shifts to the beginning of the block.
+
+
 
 Most often the value group spans a single column (or single row) as shown in the examples below. However, it is possible to handle even more complex cases where a given value group spans a block of Excel cells containing more than one column/row and describes several different endpoints within the same Protocol Application. Figure below illustrates the relative addressing of the position of the error values for a value group of measurements of the CFE assay. The value group is defined in the fourth column of the sub-block (START_COLUMN = END_COLUMN = 4) while the error values are placed in the column left to the values i.e. ERROR_COLUMN_SHIFT = 1 and ERROR_ROW_SHIFT = 0 (is omitted in this case since it is the default value 0). The error shifts are always defined in assigning mode ASSIGN_TO_VALUE.
 
