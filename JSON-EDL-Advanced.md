@@ -2,3 +2,5 @@ Excel data location may define an array of excel cells. For this purpose, Boolea
 Column indices can be set in two ways: as integers (i.e. indices as number) or as column labels (as used in the Excel standard cell addressing). For example: "COLUMN_INDICES" : [2,3,4] or "COLUMN_INDICES" : ["B","C","D"] are both valid specifications. Also for continues and large sets of indies, an alternative string based syntax is also allowed e.g. "COLUMN_INDICES" : "2-40".
 
 EDL attribute SOURCE_COMBINATION may be set true to define a piece of information obtained as a combination of data from different columns and rows. All data sources are concatenated into a single text value. If needed attribute COMBINATION_SEPARATOR may be used to set a separator string for the source combination concatenation.
+
+[**Next: Effect Blocks Advanced**](JSON-EffectBlocks-Advanced)
