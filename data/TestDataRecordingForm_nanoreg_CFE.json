@@ -1,0 +1,315 @@
+{
+	"TEMPLATE_INFO": {
+        "NAME": "CFE-Test",
+        "VERSION": "2020-05",
+        "TYPE": 1
+    },
+	
+	"DATA_ACCESS": {
+		"ITERATION": "ROW_SINGLE",
+		"SHEET_INDEX": 1,
+		"START_ROW": 2,
+        "END_ROW": 2,
+        "START_HEADER_ROW": 1,
+        "END_HEADER_ROW": 1,
+		"ALLOW_EMPTY":false,
+        "RECOGNITION": "BY_INDEX",
+		
+		"VARIABLES": {
+           	"Concentration_unit": {
+				"ITERATION": "ABSOLUTE_LOCATION",                
+                "COLUMN_INDEX": "B",
+				"ROW_INDEX": 62
+			},
+			
+			"Experiments" : 2,
+			
+			"TimeDesignations": {
+                "IS_ARRAY": true,
+                "TRIM_ARRAY": true,
+                "ITERATION": "ABSOLUTE_LOCATION",
+                "SHEET_INDEX": 1,
+                "COLUMN_INDEX": "C",
+                "COLUMN_INDICES": "3-20",
+                "ROW_INDEX": 59
+            },
+            "TimePoints": {
+                "IS_ARRAY": true,
+                "TRIM_ARRAY": true,
+                "ITERATION": "ABSOLUTE_LOCATION",
+                "SHEET_INDEX": 1,
+                "COLUMN_INDEX": "C",
+                "COLUMN_INDICES": "3-20",
+                "ROW_INDEX": 60
+            },
+			"Concentrations": {
+                "IS_ARRAY": true,
+                "TRIM_ARRAY": true,
+                "ITERATION": "ABSOLUTE_LOCATION",
+                "SHEET_INDEX": 1,
+                "COLUMN_INDEX": "C",
+                "COLUMN_INDICES": "3-20",
+                "ROW_INDEX": 63
+            }
+		},
+		"VARIABLE_MAPPINGS": [
+			{
+                "NAME": "TimeMapping",
+                "KEYS_VARIABLE": "TimeDesignations",
+                "VALUES_VARIABLE": "TimePoints"
+            }
+        ]
+	},
+	
+	"SUBSTANCE_RECORD": {
+		"PUBLIC_NAME": {
+            "ITERATION": "ABSOLUTE_LOCATION",           
+            "COLUMN_INDEX": "B",
+            "ROW_INDEX": 23
+        },
+		"SUBSTANCE_NAME": {
+            "ITERATION": "ABSOLUTE_LOCATION",
+            "COLUMN_INDEX": "B",
+            "ROW_INDEX": 23
+        },
+		
+		
+		"OWNER_NAME":"NILU",
+		
+		
+		"EXTERNAL_IDENTIFIERS": [{
+			
+			"TYPE": "CAS No",
+			
+			"ID": {
+				 "ITERATION": "ABSOLUTE_LOCATION",
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 26
+			}
+		}]
+		
+		
+	},
+	
+	"PROTOCOL_APPLICATIONS": [
+	{	
+		"PROTOCOL_TOP_CATEGORY":"TOX",  
+		"PROTOCOL_CATEGORY_CODE":"ENM_0000068_SECTION",
+		"PROTOCOL_GUIDELINE": {
+		
+		 "guideline1": {
+				"ITERATION": "ABSOLUTE_LOCATION",				
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 14
+			}
+		},
+		
+		"PROTOCOL_ENDPOINT" :"Colony Forming Efficiency",
+		
+		"PARAMETERS": {
+		
+			"E.sop_reference" :"https://www.rivm.nl/sites/default/files/2019-01/NANoREG_D5_06_DR_Identification_and_optimization_of_the_most_suitable_in_vitro_methodology_Yo3qmgPoS9aEh1-9l2OVcA.pdf",
+						
+			
+			"Highest concentration of nanomaterial in use": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "K",
+				"ROW_INDEX": 63,
+				"UNIT": "ug/cm2"
+			},
+			"Specify standard dispersion protocol used": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 35
+			},
+			
+			"E.cell_type": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 45
+			},
+			"Supplier": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 46
+			},
+			"Passage no": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 47
+			},
+			"Plate details as applic": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 48
+				
+			},
+			"Number of cells per well": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 50
+				
+			},
+			"Total volume per well": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 51
+				
+			},
+			"Medium (Supplier/Lot No.)": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"SHEET_INDEX": 1,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 52
+				
+			}
+			
+		},
+		
+		"EFFECTS_BLOCK": [
+		{
+			"LOCATION": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"IS_ARRAY": true,
+				"SHEET_INDEX": 2,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 4
+			},
+		
+			"ROW_SUBBLOCKS": "=TimePoints.size()",
+			"COLUMN_SUBBLOCKS": "=Experiments",
+			"SUBBLOCK_SIZE_ROWS": "=2+Concentrations.size()+2",
+			"SUBBLOCK_SIZE_COLUMNS": 5,
+  
+			"VALUE_GROUPS": [	
+			{
+				"NAME": "Total number of colonies",
+				"ENDPOINT_TYPE" : "Raw",
+				"START_COLUMN": 3,
+				"END_COLUMN": 3,
+				"START_ROW": 3,
+				"END_ROW": "=3+Concentrations.size()-1",
+	
+				"PARAMETERS": [
+				{
+					"NAME": "Concentration",
+					"ASSIGN": "ASSIGN_TO_VALUE",
+					"COLUMN_POS": -1,
+					"ROW_POS":0,
+					"UNIT" : "= Concentration_unit"
+				},
+				{
+					"NAME": "Exposure time",
+					"ASSIGN": "ASSIGN_TO_SUBBLOCK",
+					"COLUMN_POS":1,
+					"ROW_POS":1,
+					"MAPPING" : "TimeMapping",
+					"UNIT" : "days"
+				},
+				{
+					"NAME": "Replicate",
+					"ASSIGN": "ASSIGN_TO_VALUE",
+					"COLUMN_POS":0,
+					"ROW_POS":-2,
+					"FIX_ROW_POS_TO_START_VALUE" : true
+				}						
+				]
+			},
+			
+			{
+				"NAME" : "CFE",
+				"UNIT" : "%",
+				"ENDPOINT_TYPE" : "Raw",
+				"START_COLUMN": 4,
+				"END_COLUMN": 4,
+				"START_ROW": 3,
+				"END_ROW": "=3+Concentrations.size()-1",
+				"ERROR_COLUMN_SHIFT": 1,
+				"ERROR_QUALIFIER": "SEM",
+	
+				"PARAMETERS": [
+				{
+					"NAME": "Concentration",
+					"ASSIGN": "ASSIGN_TO_VALUE",
+					"COLUMN_POS": -2,
+					"ROW_POS":0,
+					"UNIT" : "= Concentration_unit"
+				},
+				{
+					"NAME": "Exposure time",
+					"ASSIGN": "ASSIGN_TO_SUBBLOCK",
+					"COLUMN_POS":1,
+					"ROW_POS":1,
+					"MAPPING" : "TimeMapping",
+					"UNIT" : "days"
+				},
+				{
+					"NAME": "Replicate",
+					"ASSIGN": "ASSIGN_TO_VALUE",
+					"COLUMN_POS":-1,
+					"ROW_POS":-2,
+					"FIX_ROW_POS_TO_START_VALUE" : true
+				}						
+				]
+		
+			}
+			]	
+		},
+		{
+			"LOCATION": {
+				"ITERATION": "ABSOLUTE_LOCATION",
+				"IS_ARRAY": true,
+				"SHEET_INDEX": 3,
+				"COLUMN_INDEX": "B",
+				"ROW_INDEX": 3
+			},
+		
+			"ROW_SUBBLOCKS": "=TimePoints.size()",
+			"COLUMN_SUBBLOCKS": 1,
+			"SUBBLOCK_SIZE_ROWS": "=2+Concentrations.size()+1",
+			"SUBBLOCK_SIZE_COLUMNS": 4,
+			
+			"VALUE_GROUPS": [	
+			{
+				"NAME" : "CFE",
+				"UNIT" : "%",
+				"ENDPOINT_TYPE" : "Average",
+				"START_COLUMN": 3,
+				"END_COLUMN": 3,
+				"START_ROW": 3,
+				"END_ROW": "=3+Concentrations.size()-1",
+				"ERROR_COLUMN_SHIFT": 1,
+				"ERROR_QUALIFIER": "SD",
+	
+				"PARAMETERS": [
+				{
+					"NAME": "Concentration",
+					"ASSIGN": "ASSIGN_TO_VALUE",
+					"COLUMN_POS": -1,
+					"ROW_POS":0,
+					"UNIT" : "= Concentration_unit"
+				},
+				{
+					"NAME": "Exposure time",
+					"ASSIGN": "ASSIGN_TO_SUBBLOCK",
+					"COLUMN_POS":1,
+					"ROW_POS":2,
+					"MAPPING" : "TimeMapping",
+					"UNIT" : "days"
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+	]
+}

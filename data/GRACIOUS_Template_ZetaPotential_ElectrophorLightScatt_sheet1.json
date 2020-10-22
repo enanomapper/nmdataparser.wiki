@@ -1,0 +1,246 @@
+{
+	"TEMPLATE_INFO": {
+		"NAME": "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx",
+		"VERSION": "01",
+		"TYPE": 1
+	},
+	"DATA_ACCESS": {
+		"ITERATION": "ROW_SINGLE",
+		"SHEET_INDEX": 2,
+		"START_ROW": 3,
+		"END_ROW": 6,
+		"START_HEADER_ROW": 1,
+		"END_HEADER_ROW": 2,
+		"ALLOW_EMPTY": true,
+		"RECOGNITION": "BY_INDEX"
+	},
+	"SUBSTANCE_RECORD": {
+		"PUBLIC_NAME": {
+			"COLUMN_INDEX": "C"
+		},
+		
+		"SUBSTANCE_NAME": {
+			"COLUMN_INDEX": "C"
+		},
+
+		"EXTERNAL_IDENTIFIERS": [{
+			
+			"TYPE": "CAS No",
+			
+			"ID": {
+				"COLUMN_INDEX": "F"
+			}
+		}]
+		
+	},
+	
+
+	"PROTOCOL_APPLICATIONS": [
+		{
+			"INVESTIGATION_UUID": {
+				"SOURCE_COMBINATION": true,
+				"COMBINATION_SEPARATOR": "-",
+				"COLUMN_INDEX": "C",
+				"COLUMN_INDICES": [
+					"C",
+					"M",
+					"S"
+				]
+			},
+			"PROTOCOL_APPLICATION_UUID": {
+				"SOURCE_COMBINATION": true,
+				"COMBINATION_SEPARATOR": "-",
+				"COLUMN_INDEX": "C",
+				"COLUMN_INDICES": [
+					"C",
+					"M",
+					"P",
+					"S",
+					"T",
+					"U",
+					"V",
+					"W",
+					"X",
+					"Y",
+					"Z",
+					"AA",
+					"AB",
+					"AC",
+					"AD",
+					"AE",
+					"AF",
+					"AG",
+					"AH",
+					"AI",
+					"AJ",
+					"AK",
+					"AL",
+					"AM",
+					"AN",
+					"AS"
+				]
+			},
+			"ASSAY_UUID": {
+				"SOURCE_COMBINATION": true,
+				"COMBINATION_SEPARATOR": "-",
+				"COLUMN_INDEX": "C",
+				"COLUMN_INDICES": [
+					"M",
+					"S",
+					"AS",
+					"P"
+				]
+			},
+			"PROTOCOL_TOP_CATEGORY": "P-CHEM",
+			"PROTOCOL_ENDPOINT": "Zeta Potential",
+			"PROTOCOL_CATEGORY_CODE": "ZETA_POTENTIAL_SECTION",
+			"PROTOCOL_GUIDELINE": {
+				"guideline1": {
+					"COLUMN_INDEX": "S"
+				}
+			},
+			"CITATION_YEAR": {
+				"COLUMN_INDEX": "P",
+				"DATA_INTERPRETATION": "AS_DATE"
+			},
+			"CITATION_TITLE": {
+				"COLUMN_INDEX": "A"
+			},
+			"CITATION_OWNER": {
+				"COLUMN_INDEX": "M"
+			},
+			"PARAMETERS": {
+				"material state": {
+					"COLUMN_INDEX": "I"
+				},
+				"Lot/Batch no.": {
+					"COLUMN_INDEX": "D"
+				},
+				"Vial": {
+					"COLUMN_INDEX": "G"
+				},
+				"Use of dispersant": {
+					"COLUMN_INDEX": "J"
+				},
+				"Dispersant reference": {
+					"COLUMN_INDEX": "K"
+				},
+				"Operator": {
+					"COLUMN_INDEX": "N"
+				},
+				"Assay": {
+					"COLUMN_INDEX": "S"
+				},
+				"date of preparation": {
+					"COLUMN_INDEX": "O",
+					"DATA_INTERPRETATION": "AS_DATE"
+				},
+				"date of analysis": {
+					"COLUMN_INDEX": "P",
+					"DATA_INTERPRETATION": "AS_DATE"
+				},
+				"date of acquisition": {
+					"COLUMN_INDEX": "T",
+					"DATA_INTERPRETATION": "AS_DATE"
+				},
+				"T.Cell model": {
+					"COLUMN_INDEX": "U"
+				},
+				"Resting time at room temperature": {
+					"COLUMN_INDEX": "V",
+					"UNIT": "min"
+				},
+				"Temperature": {
+					"COLUMN_INDEX": "W",
+					"UNIT": "\u2103"
+				},
+				"Thermal equilibrium time": {
+					"COLUMN_INDEX": "X",
+					"UNIT": "sec"
+				},
+				"T.Minimum runs": {
+					"COLUMN_INDEX": "Y"
+				},
+				"T.Maximum runs": {
+					"COLUMN_INDEX": "Z"
+				},
+				"Number of measurements": {
+					"COLUMN_INDEX": "AA"
+				},
+				"T.Delay between measurements": {
+					"COLUMN_INDEX": "AB",
+					"UNIT": "s"
+				},
+				"Laser focus position": {
+					"COLUMN_INDEX": "AC"
+				},
+				"T.Laser attenuation": {
+					"COLUMN_INDEX": "AD"
+				},
+				"T.Scattering angle": {
+					"COLUMN_INDEX": "AE",
+					"UNIT": "\u00B0"
+				},
+				"Applied Voltage": {
+					"COLUMN_INDEX": "AF",
+					"UNIT": "V"
+				},
+				"Model": {
+					"COLUMN_INDEX": "AG"
+				},
+				"T.Refractive index of the sample": {
+					"COLUMN_INDEX": "AH"
+				},
+				"T.Absorption index of the sample": {
+					"COLUMN_INDEX": "AI"
+				},
+				"T.Refractive index of the medium": {
+					"COLUMN_INDEX": "AJ"
+				},
+				"T.Absorption index of the medium": {
+					"COLUMN_INDEX": "AK"
+				},
+				"T.Viscosity of the suspension": {
+					"COLUMN_INDEX": "AL",
+					"UNIT": "kg/(m\u2022s)"
+				},
+				"Dielectric constant of the medium": {
+					"COLUMN_INDEX": "AM"
+				},
+				"Data Analysis model": {
+					"COLUMN_INDEX": "AN"
+				},
+				"E.sop_reference": {
+					"COLUMN_INDEX": "AS"
+				}
+			},
+			"EFFECTS": [
+				{
+					"ENDPOINT": "Zeta potential",
+					"VALUE": {
+						"COLUMN_INDEX": "AQ"
+					},
+					"UNIT": "mV",
+					"ERR_QUALIFIER": "SD",
+					"ERR_VALUE": {
+						"COLUMN_INDEX": "AR"
+					},
+					"CONDITIONS": {
+						"pH": {
+							"COLUMN_INDEX": "AO"
+						},
+						"pH (SD)": {
+							"COLUMN_INDEX": "AP"
+						},
+						"Replicate": {
+							"COLUMN_INDEX": "B"
+						},
+						"Sample name": {
+							"COLUMN_INDEX": "L"
+						}
+					}
+				}
+			]
+		}
+	]
+}
