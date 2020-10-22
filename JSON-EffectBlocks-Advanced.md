@@ -54,4 +54,6 @@ If needed, additional Boolean attributes FIX_ROW_POS_TO_START_VALUE and FIX_COLU
 
 [[images/jsonconfig/jsonCfgEB04.PNG|alt=Relative addressing of parameters]]
 
+[**Next: Example Config Files**](Example-Config-Files)
+
 
