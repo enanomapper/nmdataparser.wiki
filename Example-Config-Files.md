@@ -2,6 +2,7 @@ Example JSON configuration for JRC excel template:
 
 [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx](data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx) 
 
+[GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json](data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json) 
 
 Example JSON configuration for IOM template template: 
 
