@@ -16,7 +16,7 @@
   * [Variables](https://github.com/enanomapper/nmdataparser/wiki/JSON-Variables)
   * [Excel Data Location II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EDL-Advanced)
   * [Effect Blocks II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks-Advanced)
-  * [Example Config Files](https://github.com/enanomapper/nmdataparser/wiki/Example-Config-File)
+  * [Example Config Files](https://github.com/enanomapper/nmdataparser/wiki/Example-Config-Files)
 * Available templates
   * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
   * [In‐vitro](https://github.com/enanomapper/nmdataparser/wiki/In‐vitro)
