@@ -17,12 +17,10 @@ INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933
 
 usage: enmconvertor-{version}
  -a,--annotation <annotation>
- Path to annotation folder (see guide for folder layout)
+ Path to annotation folder (folder layout should be the same as [here](https://github.com/ideaconsult/notebooks-ambit/tree/master/enanomapper/annotation))
  -c,--command
- <data|extracttemplatefields|generatejsonconfig|generatetemplate|>   The
- type of converted content
- -h,--help
- This help
+ <data|extracttemplatefields|generatejsonconfig|generatetemplate|>   The  type of converted content
+ -h,--help  This help
  -i,--input <file>
  [data]: Input file or folder
  [extracttemplatefields]: Root spreadsheet folder as used in .properties
@@ -70,35 +68,38 @@ INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933
 
 ````
 
-## Examples
+## Examples NanoSafety Cluster Excel spreadsheets
 
-### Converting NanoSafety Cluster Excel spreadsheets
+### NANoREG/JRC style template
 
-- NANoREG/JRC style template
 
-* Example `xlsx` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx)
+- Example `xlsx` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx)
 
-* Example `json configuration` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json)  
+- Example `json configuration` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json)  
 
-- IOM–Nano–EHS data templates
+### IOM–Nano–EHS data templates
 
-* Example `xlsx` file [TestDataRecordingForm_nanoreg_CFE.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.xlsx)
 
-* Example `json configuration` file [TestDataRecordingForm_nanoreg_CFE.json](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.json)  
+- Example `xlsx` file [TestDataRecordingForm_nanoreg_CFE.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.xlsx)
 
-#### to ISA-JSONv1
+- Example `json configuration` file [TestDataRecordingForm_nanoreg_CFE.json](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.json)  
+
+
+## Converting NanoSafety Cluster Excel spreadsheets
+
+### to ISA-JSONv1
  
 ````
 java -jar enmconvertor.jar -i "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx" -j "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.json" -I xlsx -O isa -o "output.isa.json"
 ````
 
-#### to AMBIT/eNanoMapper JSON
+### to AMBIT/eNanoMapper JSON
  
 ````
 java -jar enmconvertor.jar -i "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx" -j "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.json" -I xlsx -O json -o "output.json"
 ````
 
-#### to eNanoMapper [RDF](https://www.w3.org/RDF/) 
+### to eNanoMapper [RDF](https://www.w3.org/RDF/) 
 
 #### N3 syntax
 
@@ -137,13 +138,13 @@ java -jar enmconvertor.jar -i nanowiki.cczero.4.rdf.gz -I NWrdf -O rdf -o nanowi
 
 ### ISA-JSON export software tools
 
-Available from the [ambit2-export](https://svn.code.sf.net/p/ambit/code/trunk/ambit2-all/ambit2-apps/ambit2-export/) package.
- 
+Available from the [ambit2-export](https://sourceforge.net/p/ambit/git/ci/master/tree/ambit2-all/ambit2-export/) package.
+
 ````
 <dependency>
   <groupId>ambit</groupId>
   <artifactId>ambit2-export</artifactId>
-  <version>3.0.3-SNAPSHOT</version>
+  <version>4.0.1-SNAPSHOT</version>
 </dependency>
 ````
 
@@ -152,12 +153,23 @@ Available from the [ambit2-export](https://svn.code.sf.net/p/ambit/code/trunk/am
 ````
 <dependency>
   <groupId>net.enanomapper</groupId>
-  <artifactId>nmparser</artifactId>
-  <version>1.0.3-SNAPSHOT</version>
+  <artifactId>enmexcelparser</artifactId>
+  <version>1.4.0</version>
 </dependency>
 ````
 
-### Maven repositories
+### [NanoWiki parser](nanowiki-parser)
+
+````
+<dependency>
+  <groupId>net.enanomapper</groupId>
+  <artifactId>enmnanowiki</artifactId>
+  <version>1.4.0</version>
+</dependency>
+````
+
+### [Maven repositories](https://nexus.ideaconsult.net/#nexus-search;quick~ambit2-export)
+
 
 ````
 <repository>
