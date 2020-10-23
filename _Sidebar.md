@@ -23,6 +23,7 @@
   * [In‐vivo](https://github.com/enanomapper/nmdataparser/wiki/In‐vivo)
 * How to
   * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA‐JSON-or-RDF)
+  * [Extract fields from a spreadsheet](https://github.com/enanomapper/nmdataparser/wiki/Extract-fields-from-spreadsheet-template)
   * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance)
 * Additional information
   * [How conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-conversion-works)
