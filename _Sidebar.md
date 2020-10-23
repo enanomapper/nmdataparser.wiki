@@ -20,7 +20,7 @@
 * Available templates
   * [Template Wizard](https://search-dev.data.enanomapper.net/help/#templatewizard) at [NanoSafety Data Interface](https://search.data.enanomapper.net/)
 * How to
-  * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA‐JSON-or-RDF)
+  * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-JSON,-RDF-or--ISA‐JSONv1)
   * [Extract fields from a spreadsheet](https://github.com/enanomapper/nmdataparser/wiki/Extract-fields-from-spreadsheet-template)
   * [Generate initial JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/Generate-initial-JSON-configuration)
   * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance)
