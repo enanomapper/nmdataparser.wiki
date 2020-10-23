@@ -2,6 +2,8 @@
 
 _enmconvertor_ is a command line application for converting between supported data formats with nanomaterial safety data.
 
+- Kochev, Nikolay, Nina Jeliazkova, Vesselina Paskaleva, Gergana Tancheva, Luchesar Iliev, Peter Ritchie, and Vedrin Jeliazkov. 2020. “Your Spreadsheets Can Be FAIR: A Tool and FAIRification Workflow for the ENanoMapper Database.” Nanomaterials 10 (10): 1908. https://doi.org/10.3390/nano10101908.
+
 ### Download
 
 - [Releases](https://github.com/enanomapper/nmdataparser/releases/)
@@ -87,18 +89,34 @@ INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933
 #### to ISA-JSONv1
  
 ````
-java -jar enmconvertor.jar -i "INVITRO_VIABILITY_Trypanblue_TEST.xlsx" -j "INVITRO_VIABILITY_Trypanblue.json" -I xlsx -O isa -o "INVITRO_VIABILITY_Trypan blue_TEST.isa.json"
+java -jar enmconvertor.jar -i "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx" -j "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.json" -I xlsx -O isa -o "output.isa.json"
 ````
 
-Result file (zipped) [INVITRO_VIABILITY_Trypanblue_TEST.isa.json.zip](./examples/INVITRO_VIABILITY_Trypanblue_TEST.isa.json.zip)
-
-#### to eNanoMapper [RDF](https://www.w3.org/RDF/) (N3 syntax)
-
+#### to AMBIT/eNanoMapper JSON
+ 
 ````
-java -jar enmconvertor.jar -i "INVITRO_VIABILITY_Trypanblue_TEST.xlsx" -j "INVITRO_VIABILITY_Trypanblue.json" -I xlsx -O isa -o "INVITRO_VIABILITY_Trypanblue_TEST.enm.n3"
+java -jar enmconvertor.jar -i "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx" -j "GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.json" -I xlsx -O json -o "output.json"
 ````
 
-Result file (zipped) [INVITRO_VIABILITY_Trypanblue_TEST.enm.n3.zip](./examples/INVITRO_VIABILITY_Trypanblue_TEST.enm.n3.zip)
+#### to eNanoMapper [RDF](https://www.w3.org/RDF/) 
+
+#### N3 syntax
+
+````
+java -jar enmconvertor.jar -i GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_modified.xlsx  -x GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1_modified.json -O rdf -o output.n3
+````
+
+#### JSON-LD syntax
+
+````
+java -jar enmconvertor.jar -i GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_modified.xlsx  -x GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1_modified.json -O rdf -o output.json
+````
+
+#### RDF/XML syntax
+
+````
+java -jar enmconvertor.jar -i GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_modified.xlsx  -x GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1_modified.json -O rdf -o output.rdf
+````
 
 ### Converting [NanoWiki release4](https://figshare.com/articles/NanoWiki_4/4141593)
 
@@ -108,15 +126,11 @@ Result file (zipped) [INVITRO_VIABILITY_Trypanblue_TEST.enm.n3.zip](./examples/I
 java -jar enmconvertor.jar -i nanowiki.cczero.4.rdf.gz -I NWrdf -O isa -o nanowiki.cczero.4.isa.json
 ````
 
-Result file (zipped) [nanowiki.cczero.4.isa.json.zip](./examples/nanowiki.cczero.4.isa.json.zip)
-
 #### to enanomapper [RDF](https://www.w3.org/RDF/) (N3 syntax)
 
 ````
 java -jar enmconvertor.jar -i nanowiki.cczero.4.rdf.gz -I NWrdf -O rdf -o nanowiki.cczero.4.enm.n3
 ````
-
-Result file (zipped) [nanowiki.cczero.4.enm.n3.zip](./examples/nanowiki.cczero.4.enm.n3.zip)
 
 
 ## For developers
