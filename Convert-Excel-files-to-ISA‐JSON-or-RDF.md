@@ -4,40 +4,67 @@ _enmconvertor_ is a command line application for converting between supported da
 
 ### Download
 
-[https://github.com/enanomapper/nmdataparser](https://github.com/enanomapper/nmdataparser)
+- [Releases][https://github.com/enanomapper/nmdataparser/releases/]
+- [Source code](https://github.com/enanomapper/nmdataparser)
 
 ### Usage
 
 ````
-java -jar enmconvertor.jar -h
+java -jar enmconvertor-1.4.0.jar
+INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933831
 
-usage: enmconvertor
- -h,--help                    This help
- -i,--input <file>            Input file or folder
- -I,--inputformat <format>    xls|xlsx|json|rdf|NWrdf
-                              If not specified, recognised from the input file extension
- -L,--listformats             List supported formats
- -o,--output <file>           Output file or folder
- -O,--outputformat <format>   xls|xlsx|json|rdf|isa
-                              If not specified, recognised from the output file extension
- -x,--xconfig <file>          JSON config file for input formats xls,xlsx
+usage: enmconvertor-{version}
+ -a,--annotation <annotation>
+ Path to annotation folder (see guide for folder layout)
+ -c,--command
+ <data|extracttemplatefields|generatejsonconfig|generatetemplate|>   The
+ type of converted content
+ -h,--help
+ This help
+ -i,--input <file>
+ [data]: Input file or folder
+ [extracttemplatefields]: Root spreadsheet folder as used in .properties
+ [generatejsonconfig]: Input spreadsheet
+ -I,--inputformat <format>
+ xls|xlsx|json|NWrdf|rdf
+ If not specified, recognised from input file extension
+ -L,--listformats
+ List supported formats
+ -o,--output <file>
+ Output file or folder
+ -O,--outputformat <format>
+ |json|rdf|isa|report|xlsx_jrc|xlsx_multisheet
+ If not specified, recognised from output file extension
+ -s,--sheet <sheet>
+ Sheet number to be processed. All sheets if missing
+ -t,--templateid <templateid>
+ Template identifier
+ -x,--xconfig <file>
+ [data]: JSON config file for input formats xls,xlsx
+ [extracttemplatefields]: .properties file assigning JSON to worksheets
+ [generatetemplate]: JSON file with template definitions
 
 ````
 
-Excel spreadsheets import requires a separate JSON configuration file. More details about the [Excel parser](The-Excel-data-parser). 
-Predefined JSON configuration files for the [NANoREG templates](Introduction) are provided next to each Excel file, e.g. [INVITRO/GENOTOXICITY/COMET](https://github.com/enanomapper/nmdataparser/tree/master/enmconvertor/src/site/resources/templates/INVITRO/GENOTOXICITY/COMET).   
+Excel spreadsheets import requires a separate JSON configuration file. The configuration syntax is described in this wiki.
+Predefined JSON configuration files are available via the [Template Wizard](https://search.data.enanomapper.net/help/#templatewizard)
 
 ### Supported formats
 
 ````
 java -jar enmconvertor.jar -L
 
-	(RW)	xls	Excel (.xls) spreadsheet, requires JSON configuration file (option -x)
-	(RW)	xlsx	Excel (.xlsx) spreadsheet, requires JSON configuration file (option -x)
-	(RW)	json	AMBIT JSON
-	(RW)	rdf	eNanoMapper RDF (based on BioAssayOntology RDF)
-	(W)	isa	ISA-JSON v1 (see https://github.com/ISA-tools/isa-api)
-	(R)	NWrdf	NanoWiki RDF (Semantic Media Wiki RDF export)
+INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933831
+
+(R)     xls     Excel (.xls) spreadsheet, requires JSON configuration file (option -x) on input
+(R)     xlsx    Excel (.xlsx) spreadsheet, requires JSON configuration file (option -x) on input
+(RW)    json    AMBIT JSON
+(R)     NWrdf   NanoWiki RDF (Semantic Media Wiki RDF export)
+(RW)    rdf     eNanoMapper RDF (based on BioAssayOntology RDF) , extensions .n3 , .rdf (RDF/XML) , .ttl, .json (for JSON-LD)
+(W)     isa     ISA-JSON v1 (see https://github.com/ISA-tools/isa-api)
+(W)     report  Human readable Excel export
+(W)     xlsx_jrc        Excel (.xlsx) spreadsheet template, JRC/NANOREG format
+(W)     xlsx_multisheet Excel (.xlsx) spreadsheet template, multisheet format
 
 ````
 
