@@ -13,3 +13,11 @@ https://github.com/enanomapper/tutorials/tree/master/Entering_and_analysing_nano
 ## API
 
 [http://enanomapper.github.io/API/#!/substance_1/uploadSubstance](http://enanomapper.github.io/API/#!/substance_1/uploadSubstance)
+
+## Docker
+
+to be described
+
+## Command line tool
+
+to be described
