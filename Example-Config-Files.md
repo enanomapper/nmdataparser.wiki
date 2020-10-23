@@ -1,3 +1,6 @@
+All examples, illustrations and figures from wiki section "Parser configuration via JSON" were excerpts from the following two example *.xlsx files and their corresponding JSON configurations.
+  
+
 Example JSON configuration for JRC excel template: 
 
 * [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx](data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx) 
