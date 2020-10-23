@@ -2,6 +2,10 @@
 
 _enmconvertor_ is a command line application for converting between supported data formats with nanomaterial safety data.
 
+Converting MSExcel spreadsheets requires a separate JSON configuration file. The configuration syntax is described in this wiki.
+Predefined JSON configuration files are available via the [Template Wizard](https://search.data.enanomapper.net/help/#templatewizard)
+
+
 - Kochev, Nikolay, Nina Jeliazkova, Vesselina Paskaleva, Gergana Tancheva, Luchesar Iliev, Peter Ritchie, and Vedrin Jeliazkov. 2020. “Your Spreadsheets Can Be FAIR: A Tool and FAIRification Workflow for the ENanoMapper Database.” Nanomaterials 10 (10): 1908. https://doi.org/10.3390/nano10101908.
 
 ### Download
@@ -16,8 +20,7 @@ java -jar enmconvertor-1.4.0.jar
 INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933831
 
 usage: enmconvertor-{version}
- -a,--annotation <annotation>
- Path to annotation folder (folder layout should be the same as [here](https://github.com/ideaconsult/notebooks-ambit/tree/master/enanomapper/annotation))
+ -a,--annotation <annotation>  Path to annotation folder 
  -c,--command
  <data|extracttemplatefields|generatejsonconfig|generatetemplate|>   The  type of converted content
  -h,--help  This help
@@ -45,9 +48,7 @@ usage: enmconvertor-{version}
  [generatetemplate]: JSON file with template definitions
 
 ````
-
-Excel spreadsheets import requires a separate JSON configuration file. The configuration syntax is described in this wiki.
-Predefined JSON configuration files are available via the [Template Wizard](https://search.data.enanomapper.net/help/#templatewizard)
+Note: `-a` option is not yet functional in the command line application (it is in the web application). The folder layout should be the same as [here](https://github.com/ideaconsult/notebooks-ambit/tree/master/enanomapper/annotation)
 
 ### Supported formats
 
