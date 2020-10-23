@@ -23,6 +23,9 @@ RDF export following BioAssay Ontology data model is also available. See [how to
 
 [[images/ambit2.base.data.study.gif|alt=Java class diagram]]
 
+
+https://search.data.enanomapper.net/datamodel/
+
 ### Java classes for describing Substances
 
 * [Substance](http://ambit.sourceforge.net/AMBIT2-LIBS/apidocs/ambit2/base/data/SubstanceRecord.html)
