@@ -9,7 +9,7 @@ See more about
 
 * New [(Nano)Material schema](ISA‐TAB-and-ISA‐JSON) for ISA-JSON  
 
-* [How to convert](Convert-Excel-files-to-ISA‐JSON-or-RDF) Excel data files into ISA-JSON or RDF.
+* [How to convert](Convert-Excel-files-to-JSON,-RDF-or--ISA%E2%80%90JSONv1) Excel data files into ISA-JSON or RDF.
 
 * [How to import](Import-to-eNanoMapper-database-instance) into [eNanoMapper database](http://ambit.sourceforge.net/enanomapper.html) instance.
 
