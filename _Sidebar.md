@@ -18,12 +18,11 @@
   * [Effect Blocks II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks-Advanced)
   * [Example Config Files](https://github.com/enanomapper/nmdataparser/wiki/Example-Config-Files)
 * Available templates
-  * [Phys‐Chem](https://github.com/enanomapper/nmdataparser/wiki/Phys‐Chem)
-  * [In‐vitro](https://github.com/enanomapper/nmdataparser/wiki/In‐vitro)
-  * [In‐vivo](https://github.com/enanomapper/nmdataparser/wiki/In‐vivo)
+  * Use the `Template Wizard` under NanoSafety Data Interface at https://search.data.enanomapper.net/
 * How to
   * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA‐JSON-or-RDF)
   * [Extract fields from a spreadsheet](https://github.com/enanomapper/nmdataparser/wiki/Extract-fields-from-spreadsheet-template)
+  * [Generate initial JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/Generate-initial-JSON-configuration)
   * [Import to eNanoMapper database instance](https://github.com/enanomapper/nmdataparser/wiki/Import-to-eNanoMapper-database-instance)
 * Additional information
   * [How conversion works](https://github.com/enanomapper/nmdataparser/wiki/How-conversion-works)
