@@ -4,7 +4,7 @@ _enmconvertor_ is a command line application for converting between supported da
 
 ### Download
 
-- [Releases][https://github.com/enanomapper/nmdataparser/releases/]
+- [Releases](https://github.com/enanomapper/nmdataparser/releases/)
 - [Source code](https://github.com/enanomapper/nmdataparser)
 
 ### Usage
@@ -72,10 +72,17 @@ INFO   enmparser 1.4.0 build:b5aa94d89107d6673222e381df00b48100700ed7 1603375933
 
 ### Converting NanoSafety Cluster Excel spreadsheets
 
-* Example `xlsx` file [INVITRO_VIABILITY_Trypanblue_TEST.xlsx](./examples/INVITRO_VIABILITY_Trypanblue_TEST.xlsx)
+- NANoREG/JRC style template
 
-* Example `json configuration` file [INVITRO_VIABILITY_Trypanblue.json](./templates/INVITRO/VIABILITY/TrypanBlue/INVITRO_VIABILITY_TrypanBlue.json)  
+* Example `xlsx` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt.xlsx)
 
+* Example `json configuration` file [GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json](https://github.com/enanomapper/nmdataparser/wiki/data/GRACIOUS_Template_ZetaPotential_ElectrophorLightScatt_sheet1.json)  
+
+- IOM–Nano–EHS data templates
+
+* Example `xlsx` file [TestDataRecordingForm_nanoreg_CFE.xlsx](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.xlsx)
+
+* Example `json configuration` file [TestDataRecordingForm_nanoreg_CFE.json](https://github.com/enanomapper/nmdataparser/wiki/data/TestDataRecordingForm_nanoreg_CFE.json)  
 
 #### to ISA-JSONv1
  
