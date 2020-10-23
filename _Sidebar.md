@@ -3,6 +3,7 @@
 * Data templates
   * [Introduction](https://github.com/enanomapper/nmdataparser/wiki/Introduction)
   * [NANoREG templates structure](https://github.com/enanomapper/nmdataparser/wiki/NANoREG-templates-structure)
+  * [IOM–Nano–EHS data templates](https://github.com/enanomapper/nmdataparser/wiki/NANoREGIOM–Nano–EHS-data-templates)
   * [JSON configuration](https://github.com/enanomapper/nmdataparser/wiki/JSON-configuration)
   * [ISA-TAB and ISA-JSON](https://github.com/enanomapper/nmdataparser/wiki/ISA‐TAB-and-ISA‐JSON)
 * [eNanoMapper Data Model](https://github.com/enanomapper/nmdataparser/wiki/eNanoMapper-Data-Model)
