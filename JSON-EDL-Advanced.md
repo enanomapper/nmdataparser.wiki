@@ -3,8 +3,20 @@ Column indices can be set in two ways: as integers (i.e. indices as number) or a
 
 EDL attribute SOURCE_COMBINATION may be set true to define a piece of information obtained as a combination of data from different columns and rows. All data sources are concatenated into a single text value. If needed attribute COMBINATION_SEPARATOR may be used to set a separator string for the source combination concatenation.
 
-Examples for concatenating the values of two cells with option SOURCE_COMBINATION: 
+Examples for concatenating the values of two cells with keyword SOURCE_COMBINATION: 
 
+````
+{
+	"SOURCE_COMBINATION" : true,
+	"IS_ARRAY" : true,	
+	"ITERATION" : "ABSOLUTE_LOCATION",
+	"COLUMN_INDEX" : "A",
+	"COLUMN_INDICES" : ["A","C"],
+	"ROW_INDEX" : 10   
+}
+````
+The above EDL will produce string which a concatenation of the values of cells A10 and C10 i.e. "Cell(A10)--Cell(C:10)"
+Keyword COMBINATION_SEPARATOR could be added and as a results will be obtained string: "Cell(A10)--Cell(C:10)"
 ````
 {
 	"SOURCE_COMBINATION" : true,
@@ -16,6 +28,7 @@ Examples for concatenating the values of two cells with option SOURCE_COMBINATIO
 	"ROW_INDEX" : 10   
 }
 ````
+
 
 
 [**Next: Effect Blocks Advanced**](JSON-EffectBlocks-Advanced)
