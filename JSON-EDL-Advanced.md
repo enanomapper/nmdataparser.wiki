@@ -91,7 +91,7 @@ The value defined by an ordinary EDL or via combination of sources could be tran
 	"MAPPING" : "TimeMapping"
 }
 ````
-In order to work, the above JSON config example, a mapping named "TimeMapping" must be defined in section VARIABLE_MAPPINGS. Particular mapping is defined by means of two variables of type array. The first array is a key set and the second one contains the values. The original excel cell value is replaced with corresponding mapped value i.e. the cell value is treated as a 'key' and accordingly the value for this 'key' is loaded instead of the original cell value (or the obtained source combination value when mapping is applied on top of a source combination)
+In order to work, the above JSON config example, a mapping named "TimeMapping" must be defined in section VARIABLE_MAPPINGS. Particular mapping is defined by means of two variables of type array. The first array is a key set and the second one contains the values (see previous section [**Variables**](JSON-Variables)). The original excel cell value is replaced with corresponding mapped value i.e. the cell value is treated as a 'key' and accordingly the value for this 'key' is loaded instead of the original cell value (or the obtained source combination value when mapping is applied on top of a source combination)
 
 ````
 "VARIABLE_MAPPINGS": [
