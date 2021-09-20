@@ -1,7 +1,7 @@
 Excel data location (EDL) may define an array of excel cells. For this purpose, boolean JSON attribute IS_ARRAY is set to true (if missing, default value is false). Accordingly, fields: ROW_INDICES and COLUMN_INDICES are used to define arrays of row and column indices. JSON keywords ROW_INDEX and COLUMN_INDEX are always needed regardless of the use/non-use of attributes ROW_INDICES and COLUMN_INDICES (this is a JSON syntax redundancy for these EDL cases).
 
 Since all row/column indices are given explicitly it is not needed to be consequent numbers, hence more complex sets of excel cells are gathered in the array in this way. 
-Column indices can be set in two ways: as integers (i.e. indices as number) or as column labels (as used in the Excel standard cell addressing). For example: "COLUMN_INDICES" : [2,3,4] or "COLUMN_INDICES" : ["B","C","D"] are both valid specifications. Also for continues and large sets of indices, an alternative string based syntax is also allowed e.g. "COLUMN_INDICES" : "2-40".
+Column indices can be set in two ways: as integers (i.e. indices as numbers) or as column labels (as used in the Excel standard cell addressing). For example: "COLUMN_INDICES" : [2,3,4] or "COLUMN_INDICES" : ["B","C","D"] are both valid specifications. Also for continues and large sets of indices, an alternative string based syntax is also allowed e.g. "COLUMN_INDICES" : "2-40".
 
 IS_ARRAY option is needed to define variables which are arrays (see previous section [**Variables**](JSON-Variables)).
 
