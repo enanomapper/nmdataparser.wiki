@@ -46,7 +46,7 @@ The cells could be combined in a reverse order (or any order if more than two ce
 ````
 
 ### **Combination of different sources**
-The defined block of cells (or grid of cells if the indices are not consequent) could be combined with the values stored in variables e.g.
+The defined block of cells (or grid of cells if the indices are not consequent) could be combined with the values stored in variables. For this purpose JSON attribute VARIABLE_KEYS is used.
 ````
 {
 	"SOURCE_COMBINATION" : true,
@@ -62,5 +62,22 @@ The defined block of cells (or grid of cells if the indices are not consequent) 
 The above JSON configuration will concatenate cells A10 and C10 together with the values stored in variables var1 and var2 e.g. the result string will be in the form: "Cell(C10)--Cell(A:10)--var1--var2"
 
 Accordingly var1 and var2 must be defined in JSON section VARIABLES.
+
+Additionally value defined directly in the JSON section of an EDL could be added to a source combination e.g.:
+
+````
+{
+	"SOURCE_COMBINATION" : true,
+	"IS_ARRAY" : true,
+	"COMBINATION_SEPARATOR" : "--",
+	"ITERATION" : "ABSOLUTE_LOCATION",
+	"COLUMN_INDEX" : "A",
+	"COLUMN_INDICES" : ["A","C"],
+	"ROW_INDEX" : 10,
+	"VARIABLE_KEYS" : ["var1", "var2"],
+	"JSON_VALUE" : "10 nm"   
+}
+````
+The obtained combined string will look like: "Cell(C10)--Cell(A:10)--var1--var2--10 nm".
 
 [**Next: Effect Blocks Advanced**](JSON-EffectBlocks-Advanced)
