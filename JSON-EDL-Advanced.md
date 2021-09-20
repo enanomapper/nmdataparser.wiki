@@ -19,7 +19,7 @@ Examples for concatenating the values of two cells with keyword SOURCE_COMBINATI
 ````
 The above EDL will produce string which a concatenation of the values of cells A10 and C10 i.e. "Cell(A10)Cell(C:10)".
 
-Keyword COMBINATION_SEPARATOR could be added and as a results will be obtained string: "Cell(A10)--Cell(C:10)"
+Keyword, "COMBINATION_SEPARATOR" : "--", could be added and as a results following string will be obtained: "Cell(A10)--Cell(C:10)"
 ````
 {
 	"SOURCE_COMBINATION" : true,
