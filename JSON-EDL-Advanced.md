@@ -1,8 +1,9 @@
-Excel data location (EDL) may define an array of excel cells. For this purpose, Boolean JSON attribute IS_ARRAY is set to true (if missing, default value is false). Accordingly, fields: ROW_INDICES and COLUMN_INDICES are used to define arrays of row and column indices. Since all row/column indices are given explicitly it is not needed to be consequent numbers hence more complex sets of excel cells are gathered in the array in this way. 
+Excel data location (EDL) may define an array of excel cells. For this purpose, boolean JSON attribute IS_ARRAY is set to true (if missing, default value is false). Accordingly, fields: ROW_INDICES and COLUMN_INDICES are used to define arrays of row and column indices. Since all row/column indices are given explicitly it is not needed to be consequent numbers, hence more complex sets of excel cells are gathered in the array in this way. 
 Column indices can be set in two ways: as integers (i.e. indices as number) or as column labels (as used in the Excel standard cell addressing). For example: "COLUMN_INDICES" : [2,3,4] or "COLUMN_INDICES" : ["B","C","D"] are both valid specifications. Also for continues and large sets of indices, an alternative string based syntax is also allowed e.g. "COLUMN_INDICES" : "2-40".
 
 Typically IS_ARRAY option is used to define variables which are arrays (see previous section [**Variables**](JSON-Variables)).
 
+### **Cell values combination**
 EDL attribute SOURCE_COMBINATION may be set true to define a piece of information obtained as a combination of the data from different columns and rows. All data sources are concatenated into a single text value. If needed attribute COMBINATION_SEPARATOR may be used to set a separator string for the source combination concatenation.
 
 Examples for concatenating the values of two cells with keyword SOURCE_COMBINATION: 
@@ -31,7 +32,7 @@ Keyword, "COMBINATION_SEPARATOR" : "--", could be added and as a results followi
 	"ROW_INDEX" : 10   
 }
 ````
-The cell could be combined in a reverse order (or any order if more than two cell are specified) e.g. following results will be obtained : "Cell(C10)--Cell(A:10)"
+The cells could be combined in a reverse order (or any order if more than two cell are specified) e.g. following results will be obtained : "Cell(C10)--Cell(A:10)"
 ````
 {
 	"SOURCE_COMBINATION" : true,
@@ -44,5 +45,22 @@ The cell could be combined in a reverse order (or any order if more than two cel
 }
 ````
 
+### **Combination of different sources**
+The defined block of cells (or grid of cells if the indices are not consequent) could be combined with the values stored in variables e.g.
+````
+{
+	"SOURCE_COMBINATION" : true,
+	"IS_ARRAY" : true,
+	"COMBINATION_SEPARATOR" : "--",
+	"ITERATION" : "ABSOLUTE_LOCATION",
+	"COLUMN_INDEX" : "A",
+	"COLUMN_INDICES" : ["A","C"],
+	"ROW_INDEX" : 10,
+	"VARIABLE_KEYS" : ["var1", "var2"]   
+}
+````
+The above JSON configuration will concatenate cells A10 and C10 together with the values stored in variables var1 and var2 e.g. the result string will be in the form: "Cell(C10)--Cell(A:10)--var1--var2"
+
+Accordingly var1 and var2 must be defined in JSON section VARIABLES.
 
 [**Next: Effect Blocks Advanced**](JSON-EffectBlocks-Advanced)
