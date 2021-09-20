@@ -32,7 +32,7 @@ Keyword, "COMBINATION_SEPARATOR" : "--", could be added and as a results followi
 	"ROW_INDEX" : 10   
 }
 ````
-The cells could be combined in a reverse order (or any order if more than two cell are specified) e.g. following results will be obtained : "Cell(C10)--Cell(A:10)"
+The cells could be combined in a reverse order (or any order if more than two cells are specified) e.g. following results will be obtained : "Cell(C10)--Cell(A:10)"
 ````
 {
 	"SOURCE_COMBINATION" : true,
