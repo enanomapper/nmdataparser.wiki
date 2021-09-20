@@ -81,7 +81,7 @@ Additionally value defined directly in the JSON section of an EDL could be added
 The obtained combined string will look like: "Cell(C10)--Cell(A:10)--json-val--var1--var2". The order of source combination (string concatenation) is ARRAY + JSON_VALUE + VARIABLES. 
 
 ### **Mapping**
-The value defined by ordinary EDL or via combination of sources could be transformed (mapped) using JSON attribute "MAPPING"
+The value defined by an ordinary EDL or via combination of sources could be transformed (mapped) using JSON attribute "MAPPING" e.g. Cell(A10) --> new mapped value:
   
 ````
 {	
@@ -91,7 +91,7 @@ The value defined by ordinary EDL or via combination of sources could be transfo
 	"MAPPING" : "TimeMapping"
 }
 ````
-In order to work, the above JSON config example, a mapping named "TimeMapping" must be defined in section VARIABLE_MAPPINGS e.g.
+In order to work, the above JSON config example, a mapping named "TimeMapping" must be defined in section VARIABLE_MAPPINGS. Particular mapping is defined by means of two variables of type array. The first array is a key set and the second one contains the values. The original excel cell value is replaced with corresponding mapped value i.e. the cell value is treated as a 'key' and accordingly the value for this 'key' is loaded instead of the original cell value (or the obtained source combination value when mapping is applied on top of a source combination)
 
 ````
 "VARIABLE_MAPPINGS": [
