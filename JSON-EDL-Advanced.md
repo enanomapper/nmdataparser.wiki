@@ -75,9 +75,33 @@ Additionally value defined directly in the JSON section of an EDL could be added
 	"COLUMN_INDICES" : ["A","C"],
 	"ROW_INDEX" : 10,
 	"VARIABLE_KEYS" : ["var1", "var2"],
-	"JSON_VALUE" : "10 nm"   
+	"JSON_VALUE" : "json-val"   
 }
 ````
-The obtained combined string will look like: "Cell(C10)--Cell(A:10)--var1--var2--10 nm".
+The obtained combined string will look like: "Cell(C10)--Cell(A:10)--json-val--var1--var2". The order of source combination (string concatenation) is ARRAY + JSON_VALUE + VARIABLES. 
+
+### **Mapping**
+The value defined by ordinary EDL or via combination of sources could be transformed (mapped) using JSON attribute "MAPPING"
+  
+````
+{	
+	"ITERATION" : "ABSOLUTE_LOCATION",
+	"COLUMN_INDEX" : "A",	
+	"ROW_INDEX" : 10,
+	"MAPPING" : "TimeMapping"
+}
+````
+In order to work, the above JSON config example, a mapping named "TimeMapping" must be defined in section VARIABLE_MAPPINGS e.g.
+
+````
+"VARIABLE_MAPPINGS": [
+	{
+		"NAME": "TimeMapping",
+		"KEYS_VARIABLE": "TimeDesignations",
+		"VALUES_VARIABLE": "TimePoints"
+	}
+]
+````
+
 
 [**Next: Effect Blocks Advanced**](JSON-EffectBlocks-Advanced)
