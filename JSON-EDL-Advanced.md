@@ -39,7 +39,7 @@ The cell could be combined in a reverse order (or any order if more than two cel
 	"COMBINATION_SEPARATOR" : "--",
 	"ITERATION" : "ABSOLUTE_LOCATION",
 	"COLUMN_INDEX" : "A",
-	"COLUMN_INDICES" : ["A","C"],
+	"COLUMN_INDICES" : ["C","A"],
 	"ROW_INDEX" : 10   
 }
 ````
