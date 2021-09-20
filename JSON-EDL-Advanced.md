@@ -6,7 +6,7 @@ Column indices can be set in two ways: as integers (i.e. indices as numbers) or 
 IS_ARRAY option is needed to define variables which are arrays (see previous section [**Variables**](JSON-Variables)).
 
 ### **Cell values combination**
-EDL attribute SOURCE_COMBINATION may be set true to define a piece of information obtained as a combination of the data from different columns and rows. All data sources are concatenated into a single text value. If needed attribute COMBINATION_SEPARATOR may be used to set a separator string for the source combination concatenation.
+EDL attribute SOURCE_COMBINATION may be set true to define a piece of information obtained as a combination of the data from different columns and rows. All data sources are concatenated into a single text value. If needed, attribute COMBINATION_SEPARATOR may be used to set a separator string for the source combination concatenation.
 
 Examples for concatenating the values of two cells with keyword SOURCE_COMBINATION: 
 
