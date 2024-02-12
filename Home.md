@@ -1,8 +1,8 @@
 Welcome to the documentation of _nmdataparser_.
 
-[[https://search.data.enanomapper.net/assets/img/guide/templates/DEFAULT.png]]
+[[https://enanomapper.adma.ai/assets/img/guide/templates/DEFAULT.png]]
 
-_nmdataparser_ is a Java library implementing a configurable parser for [programmatic](http://enanomapper.github.io/API/#!/substance_1/uploadSubstance) import of substance composition, characterisation, and assay data from spreadsheet documents into the [eNanoMapper database](https://search.data.enanomapper.net). 
+_nmdataparser_ is a Java library implementing a configurable parser for [programmatic](http://enanomapper.github.io/API/#!/substance_1/uploadSubstance) import of substance composition, characterisation, and assay data from spreadsheet documents into the [eNanoMapper database](https://enanomapper.adma.ai/). 
 
 A command-line tool, [_enmconvertor_](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-ISA%E2%80%90JSON-or-RDF), is also provided.
 
