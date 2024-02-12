@@ -13,4 +13,4 @@ The data model allows for integration of content from a variety of sources: OECD
 
 [[images/eNMAmbitIO.png|alt=eNanoMapper/Ambit Import & Export]]
 
-Additional resources about the eNanoMapper data model can be found at: https://search.data.enanomapper.net/datamodel/
+Additional resources about the eNanoMapper data model can be found at: https://enanomapper.adma.ai/datamodel/
