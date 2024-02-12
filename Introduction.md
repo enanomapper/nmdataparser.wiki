@@ -1,4 +1,4 @@
-The [Template Wizard](https://enanomapper.adma.ai/help/#templatewizard) is a new online tool to generate data entry Excel templates and configuration and enable import into an [eNanoMapper database instance](https://data.enanomapper.net)
+The [Template Wizard](https://enanomapper.adma.ai/help/#templatewizard) is a new online tool to generate data entry Excel templates and configuration and enable import into an [eNanoMapper database instance](https://enanomapper.adma.ai/projects/enanomapper/)
 
 - While not strictly following the [ISA-TAB](http://isa-tools.org/) and [ISA-TAB-Nano](https://wiki.nci.nih.gov/display/icr/isa-tab-nano) formats, the [NANoREG templates](http://www.rivm.nl/en/About_RIVM/International/International_Projects/Completed/NANoREG/NANoREG_Results_Repository_sub_page_ISA_TAB_nano_templates) have been designed around `ISA-Tab-logic`, i.e. structuring the data in investigation-study-assay related groups.
 
