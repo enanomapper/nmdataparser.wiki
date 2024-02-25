@@ -1,6 +1,6 @@
 eNanoMapper/Ambit system was developed so that to its data model can efficiently handle information about the substances and nanomaterials (NM) in a more universal way providing interoperability with various formats and serializations. Ambit fully supports IUCLID format which is especially fit for regulatory purposes as well as for the complex data organization of the experimental graph utilized in ISA-TAB format. These are powerful features enabling efficient handling of NMs data in a generic fashion. The eNanoMapper/Ambit data model is outlined in following figure:
 
-[[images/AmbitDataModel.png|alt=eNanoMapper/Ambit data model]]
+[[images/ambitdatamodel_2.png|alt=eNanoMapper/Ambit data model]]
 
 It is comprised by a variety of data component (entities) serving different roles for the formalization, encapsulation and sterilization of bits of information about particular substance/nanomaterial from the reality. Each component (entity) of the data model can be treated and represented via: a table/tables from a relation database or Java classes - another flexible approach to handle the data internally. This dual handling the data model is the basis of Ambit chemoinformatics/nanoinformatics platform and is used for implementing the core functionalities and the Ambit REST API.
 
@@ -11,6 +11,6 @@ Substance physicochemical and biological properties are described by means of ri
 
 The data model allows for integration of content from a variety of sources: OECD HTs (IUCLID5 and IUCLID6 files or direct retrieval IUCLID servers, http://iuclid.eu/), custom spreadsheet templates, SQL dumps from other databases, custom formats, provided by partners (e.g., the NanoWiki RDF dump and ISA-TAB converted by compressing the chain of protocols into a single entry, yet retaining all the protocol parameters and recording the material as a substance and the rest of the factors as experimental conditions. Once the data is put into the eNanoMapper database variety of options for export, data conversion, data retrieval and data analysis are feasible. eNanoMapper/Ambit data model is sophisticated and flexible and allows variety of views of the data implemented via the rich and powerful Web GUI based on JToxKit java script library as well as many custom approaches for accessing the data trough REST-API via external tools like Jupyter notebooks and KNIME analytics software system.
 
-[[images/eNMAmbitIO.png|alt=eNanoMapper/Ambit Import & Export]]
+[[images/eNMAmbitIO_2.png|alt=eNanoMapper/Ambit Import & Export]]
 
 Additional resources about the eNanoMapper data model can be found at: https://enanomapper.adma.ai/datamodel/
