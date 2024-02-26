@@ -14,7 +14,7 @@ Upload of NM data from various spreadsheet templates;
 * Capsulation/hiding of the original raw data details (when needed);
 * Open source;
 
-NMDataParser configuration syntax is based solely on the simplicity of [JSON](https://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf) format. JSON (JavaScript Object Notation) is an open standard data interchange file format used to store and transmit data objects consisting of attribute–value pairs and array data types. JSON format is also human-readable, lightweight, text-based and language independent syntax.
+NMDataParser configuration syntax is based solely on the simplicity of [JSON](https://ecma-international.org/wp-content/uploads/ECMA-404_2nd_edition_december_2017.pdf) format. JSON (JavaScript Object Notation) is an open standard data interchange file format used to store and transmit data objects consisting of attribute–value pairs and array data types. JSON format is also human-readable, lightweight, text-based and language independent syntax.
 
 NMDataParser recognizes the missing or wrong type attributes in the EDLs ([Excel Data Locations](JSON-EDL)) or other JSON sections and returns corresponding error messages. Error messages are crucial for the correct configuration of the NM data import and especially helpful when the JSON configuration is performed manually. The latter is quite common case since the domain expert knowledge is extensively used in the process of parser configuration.
 
