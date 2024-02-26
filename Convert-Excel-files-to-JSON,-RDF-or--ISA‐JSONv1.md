@@ -3,7 +3,7 @@
 _enmconvertor_ is a command line application for converting between supported data formats with nanomaterial safety data.
 
 Converting MSExcel spreadsheets requires a separate JSON configuration file. The configuration syntax is described in this wiki.
-Predefined JSON configuration files are available via the [Template Wizard](https://search.data.enanomapper.net/help/#templatewizard)
+Predefined JSON configuration files are available via the [Template Wizard](https://enanomapper.adma.ai/help/#templatewizard)
 
 
 - Kochev, Nikolay, Nina Jeliazkova, Vesselina Paskaleva, Gergana Tancheva, Luchesar Iliev, Peter Ritchie, and Vedrin Jeliazkov. 2020. “Your Spreadsheets Can Be FAIR: A Tool and FAIRification Workflow for the ENanoMapper Database.” Nanomaterials 10 (10): 1908. https://doi.org/10.3390/nano10101908.
