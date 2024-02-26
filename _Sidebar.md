@@ -19,7 +19,7 @@
   * [Effect Blocks II (advanced)](https://github.com/enanomapper/nmdataparser/wiki/JSON-EffectBlocks-Advanced)
   * [Example Config Files](https://github.com/enanomapper/nmdataparser/wiki/Example-Config-Files)
 * Available templates
-  * [Template Wizard](https://search-dev.data.enanomapper.net/help/#templatewizard) at [NanoSafety Data Interface](https://search.data.enanomapper.net/)
+  * [Template Wizard](https://enanomapper.adma.ai/help/#templatewizard) at [NanoSafety Data Interface](https://enanomapper.adma.ai/)
 * How to
   * [Convert Excel files to ISA‐JSON or RDF](https://github.com/enanomapper/nmdataparser/wiki/Convert-Excel-files-to-JSON,-RDF-or--ISA‐JSONv1)
   * [Extract fields from a spreadsheet](https://github.com/enanomapper/nmdataparser/wiki/Extract-fields-from-spreadsheet-template)
